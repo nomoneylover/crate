@@ -1877,7 +1877,7 @@
     "Asian Music",
     "K-Pop"
    ],
-   "rating": 0,
+   "rating": 1.5,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/6a8ff1c08e12cea161744cd53a8def79/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -1885,7 +1885,8 @@
    "id": "mwzxauxbybtv",
    "no": 74,
    "added": "2026-11-28",
-   "addedAt": "2026-11-28 13:41"
+   "addedAt": "2026-11-28 13:41",
+   "updated": "2026-11-28 13:57"
   }
  },
  "boards": [
