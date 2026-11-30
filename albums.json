@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 75,
+ "seq": 78,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -1901,7 +1901,7 @@
     "R&B",
     "Pop"
    ],
-   "rating": 0,
+   "rating": 3,
    "comment": "",
    "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/af72e6a95cb27e4ae2c7d92f3a2865b7.png",
    "ytm": "",
@@ -1909,7 +1909,108 @@
    "id": "mx2sdnqh5uxi",
    "no": 75,
    "added": "2026-11-30",
-   "addedAt": "2026-11-30 13:47"
+   "addedAt": "2026-11-30 13:47",
+   "updated": "2026-11-30 14:21"
+  },
+  "mx2tmkw0gf9v": {
+   "artist": "Red Velvet",
+   "title": "‘The ReVe Festival 2022 - Birthday’",
+   "year": "2022",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Dance-pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d79ff610d0ebde288479141b10cdf35a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 2,
+     "title": "BYE BYE",
+     "yt": "https://music.youtube.com/watch?v=TPNUscDJvew"
+    },
+    {
+     "n": 3,
+     "title": "롤러코스터 On A Ride",
+     "yt": "https://music.youtube.com/watch?v=bpi4tmDfbFw"
+    },
+    {
+     "n": 4,
+     "title": "ZOOM",
+     "yt": "https://music.youtube.com/watch?v=6WCiPEH6Cak"
+    }
+   ],
+   "id": "mx2tmkw0gf9v",
+   "no": 76,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 14:22"
+  },
+  "mx2tned7oknw": {
+   "artist": "LE SSERAFIM",
+   "title": "FEARLESS",
+   "year": "2022",
+   "tags": [
+    "K-Pop",
+    "Dance-pop",
+    "pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/5f/12/775f1245-eb8e-994a-19c8-2137a0374f92/22UMGIM45949.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "The World Is My Oyster",
+     "yt": "https://music.youtube.com/watch?v=lUL7bX_Fa1c"
+    },
+    {
+     "n": 2,
+     "title": "FEARLESS",
+     "yt": "https://music.youtube.com/watch?v=82gb0tGRCvk"
+    },
+    {
+     "n": 3,
+     "title": "Blue Flame",
+     "yt": "https://music.youtube.com/watch?v=Hqvdr91LoSI"
+    },
+    {
+     "n": 4,
+     "title": "The Great Mermaid",
+     "yt": "https://music.youtube.com/watch?v=bi6wlq4148s"
+    },
+    {
+     "n": 5,
+     "title": "Sour Grapes",
+     "yt": "https://music.youtube.com/watch?v=V9Wsm0hlLUI"
+    }
+   ],
+   "id": "mx2tned7oknw",
+   "no": 77,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 14:22"
+  },
+  "mx2tphd581e3": {
+   "artist": "Tinashé",
+   "title": "Popstar",
+   "year": "",
+   "tags": [
+    "Pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/668f64d2c8ff1c74414c5434dd19bb05.png",
+   "ytm": "",
+   "yt": "",
+   "id": "mx2tphd581e3",
+   "no": 78,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 14:24",
+   "updated": "2026-11-30 15:01"
   }
  },
  "boards": [
@@ -1939,7 +2040,9 @@
     "mvz65zhevj6d",
     "mvs1bby0jg95",
     "mwzwc0y165rl",
-    "mwzxauxbybtv"
+    "mwzxauxbybtv",
+    "mx2tmkw0gf9v",
+    "mx2tned7oknw"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
@@ -2030,7 +2133,8 @@
     "mwzwc0y165rl",
     "mwzxauxbybtv",
     "mww5ki81sufo",
-    "mx2sdnqh5uxi"
+    "mx2sdnqh5uxi",
+    "mx2tphd581e3"
    ],
    "created": "2026-11-02",
    "name": "2026년 11월",
