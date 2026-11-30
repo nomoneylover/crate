@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 74,
+ "seq": 75,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -1892,6 +1892,24 @@
    "added": "2026-11-28",
    "addedAt": "2026-11-28 13:41",
    "updated": "2026-11-28 13:57"
+  },
+  "mx2sdnqh5uxi": {
+   "artist": "Kehlani",
+   "title": "Kehlani (Uncut Edition)",
+   "year": "2026",
+   "tags": [
+    "R&B",
+    "Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/af72e6a95cb27e4ae2c7d92f3a2865b7.png",
+   "ytm": "",
+   "yt": "",
+   "id": "mx2sdnqh5uxi",
+   "no": 75,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 13:47"
   }
  },
  "boards": [
@@ -2011,7 +2029,8 @@
     "mwzs8dbkd245",
     "mwzwc0y165rl",
     "mwzxauxbybtv",
-    "mww5ki81sufo"
+    "mww5ki81sufo",
+    "mx2sdnqh5uxi"
    ],
    "created": "2026-11-02",
    "name": "2026년 11월",
