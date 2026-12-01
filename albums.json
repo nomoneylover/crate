@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 78,
+ "seq": 87,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2011,9 +2011,331 @@
    "added": "2026-11-30",
    "addedAt": "2026-11-30 14:24",
    "updated": "2026-11-30 15:01"
+  },
+  "mx2yvy5z0rsb": {
+   "artist": "Red Velvet",
+   "title": "Monster - The 1st Mini Album",
+   "year": "",
+   "tags": [
+    "K-Pop",
+    "Dance-pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/fd9eccc701ab53a300cfa54a7014e688.png",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Monster",
+     "yt": "https://music.youtube.com/watch?v=Ujb-gvqsoi0"
+    },
+    {
+     "n": 2,
+     "title": "Diamond",
+     "yt": "https://music.youtube.com/watch?v=cg-R48QN0Cg"
+    },
+    {
+     "n": 3,
+     "title": "Feel Good",
+     "yt": "https://music.youtube.com/watch?v=0Pokw-ouRqI"
+    },
+    {
+     "n": 4,
+     "title": "Jelly",
+     "yt": "https://music.youtube.com/watch?v=Ct0i0lDrfDM"
+    }
+   ],
+   "id": "mx2yvy5z0rsb",
+   "no": 79,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:49",
+   "moods": [
+    "거친",
+    "모던",
+    "풍성"
+   ],
+   "updated": "2026-11-30 16:50"
+  },
+  "mx2ywrroix89": {
+   "artist": "NewJeans",
+   "title": "NewJeans 1st EP 'New Jeans'",
+   "year": "2022",
+   "tags": [
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/64/34/4e64344b-3ac6-c503-2c41-257a15401416/192641873096_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "청량",
+    "설렘",
+    "깔끔"
+   ],
+   "id": "mx2ywrroix89",
+   "no": 80,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:49"
+  },
+  "mx2yyewc7viq": {
+   "artist": "Kiss of Life",
+   "title": "KISS OF LIFE (KISS OF LIFE)",
+   "year": "",
+   "tags": [
+    "K-Pop",
+    "Pop",
+    "Dance-pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/23de1f3b4ece0183265862e027fc1871.png",
+   "ytm": "",
+   "yt": "",
+   "id": "mx2yyewc7viq",
+   "no": 81,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:51"
+  },
+  "mx2yzzusn1qu": {
+   "artist": "KiiiKiii",
+   "title": "WhyKiiiKiii",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "digicore",
+    "disco",
+    "Dance-pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/82/06/078206df-b63f-d1e6-4c62-d56e69949b30/885288015478.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 3,
+     "title": "Pop Off Pop Off",
+     "yt": "https://music.youtube.com/watch?v=gU3_X2uerFY"
+    },
+    {
+     "n": 4,
+     "title": "SWEET SOUR",
+     "yt": "https://music.youtube.com/watch?v=aLXF1LArsyM"
+    },
+    {
+     "n": 5,
+     "title": "Candy Pink Magic Hole Flip Phone",
+     "yt": ""
+    }
+   ],
+   "id": "mx2yzzusn1qu",
+   "no": 82,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:52"
+  },
+  "mx2z0r3uwv2x": {
+   "artist": "Hearts2Hearts",
+   "title": "The Chase",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "deep-house",
+    "house"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a9f7de4c629e2808261b508008356905/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "미니멀"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "The Chase",
+     "yt": "https://music.youtube.com/watch?v=kxUA2wwYiME"
+    }
+   ],
+   "id": "mx2z0r3uwv2x",
+   "no": 83,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:53"
+  },
+  "mx2z36qvdquy": {
+   "artist": "ILLIT",
+   "title": "MAMIHLAPINATAPAI",
+   "year": "2026",
+   "tags": [
+    "disco",
+    "K-Pop",
+    "Dance-pop"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/56/04/db5604ab-c7f4-b982-8c76-98ee766ac294/823375069195_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "미니멀",
+    "거친"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "GRWM (Get Ready With Me)",
+     "yt": "https://music.youtube.com/watch?v=2pvsjynTefU"
+    },
+    {
+     "n": 2,
+     "title": "It's Me",
+     "yt": "https://music.youtube.com/watch?v=bMhDJ0S0OBA"
+    },
+    {
+     "n": 3,
+     "title": "paw, paw!",
+     "yt": "https://music.youtube.com/watch?v=b8xFEnrDuIU"
+    }
+   ],
+   "id": "mx2z36qvdquy",
+   "no": 84,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:54"
+  },
+  "mx2z45as7sll": {
+   "artist": "aespa",
+   "title": "Armageddon - The 1st Album",
+   "year": "2024",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "edm",
+    "hyper-pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/185323bb418693348a930cc4ea80e61d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "거친",
+    "풍성",
+    "차가운",
+    "모던"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Supernova",
+     "yt": "https://music.youtube.com/watch?v=phuiiNCxRMg"
+    },
+    {
+     "n": 2,
+     "title": "Armageddon",
+     "yt": "https://music.youtube.com/watch?v=nFYwcndNuOY"
+    },
+    {
+     "n": 3,
+     "title": "Set The Tone",
+     "yt": "https://music.youtube.com/watch?v=iW61qhInTUU"
+    },
+    {
+     "n": 5,
+     "title": "Licorice",
+     "yt": "https://music.youtube.com/watch?v=sU0FVs9Enq8"
+    }
+   ],
+   "id": "mx2z45as7sll",
+   "no": 85,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:55"
+  },
+  "mx2z5p1q7330": {
+   "artist": "NewJeans",
+   "title": "Get Up",
+   "year": "",
+   "tags": [
+    "K-Pop",
+    "Dance-pop",
+    "garage"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/b8759014d94329fdc2be9f8eac1df359.png",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "미니멀",
+    "몽환"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "New Jeans",
+     "yt": "https://music.youtube.com/watch?v=yFTAYXDTjqI"
+    },
+    {
+     "n": 2,
+     "title": "Super Shy",
+     "yt": "https://music.youtube.com/watch?v=_GAjeFJ-OKU"
+    },
+    {
+     "n": 3,
+     "title": "ETA",
+     "yt": "https://music.youtube.com/watch?v=jOTfBlKSQYY"
+    },
+    {
+     "n": 4,
+     "title": "Cool With You",
+     "yt": "https://music.youtube.com/watch?v=kKsivrgoyDw"
+    },
+    {
+     "n": 5,
+     "title": "Get Up",
+     "yt": "https://music.youtube.com/watch?v=SXM1q0CTfew"
+    }
+   ],
+   "id": "mx2z5p1q7330",
+   "no": 86,
+   "added": "2026-11-30",
+   "addedAt": "2026-11-30 16:56"
+  },
+  "mx4t8b0285x2": {
+   "artist": "Alewya",
+   "title": "Zero",
+   "year": "2026",
+   "tags": [
+    "Electro"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dcaaf7eb787f321b4199f8c35f84e336/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mx4t8b0285x2",
+   "no": 87,
+   "added": "2026-12-01",
+   "addedAt": "2026-12-01 23:46"
   }
  },
  "boards": [
+  {
+   "id": "mx4t8i3zzp04",
+   "albumIds": [
+    "mx4t8b0285x2"
+   ],
+   "created": "2026-12-01",
+   "name": "2026년 12월",
+   "note": "",
+   "cols": 0,
+   "captions": true,
+   "numbers": true
+  },
   {
    "id": "mwyxxzq7uz3r",
    "albumIds": [
@@ -2042,7 +2364,15 @@
     "mwzwc0y165rl",
     "mwzxauxbybtv",
     "mx2tmkw0gf9v",
-    "mx2tned7oknw"
+    "mx2tned7oknw",
+    "mx2yvy5z0rsb",
+    "mx2ywrroix89",
+    "mx2yyewc7viq",
+    "mx2yzzusn1qu",
+    "mx2z0r3uwv2x",
+    "mx2z36qvdquy",
+    "mx2z45as7sll",
+    "mx2z5p1q7330"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
