@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 87,
+ "seq": 89,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2310,7 +2310,8 @@
    "title": "Zero",
    "year": "2026",
    "tags": [
-    "Electro"
+    "Electro",
+    "afro"
    ],
    "rating": 0,
    "comment": "",
@@ -2320,14 +2321,69 @@
    "id": "mx4t8b0285x2",
    "no": 87,
    "added": "2026-12-01",
-   "addedAt": "2026-12-01 23:46"
+   "addedAt": "2026-12-01 23:46",
+   "moods": [
+    "미니멀",
+    "몽환",
+    "끈적"
+   ],
+   "updated": "2026-12-01 23:48"
+  },
+  "mx4te215dj20": {
+   "artist": "PLAVE",
+   "title": "Lowkey",
+   "year": "2026",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Dance-pop",
+    "garage"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ded5714e61435417e538734e0bd810e7/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "청량",
+    "풍성"
+   ],
+   "id": "mx4te215dj20",
+   "no": 88,
+   "added": "2026-12-01",
+   "addedAt": "2026-12-01 23:50"
+  },
+  "mx4tgqtujnb8": {
+   "artist": "TAEYEON",
+   "title": "Unspecial - The 4th Album",
+   "year": "2026",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b216dd28f3a2f1d0c415d0141552c40d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "몽환"
+   ],
+   "id": "mx4tgqtujnb8",
+   "no": 89,
+   "added": "2026-12-01",
+   "addedAt": "2026-12-01 23:53"
   }
  },
  "boards": [
   {
    "id": "mx4t8i3zzp04",
    "albumIds": [
-    "mx4t8b0285x2"
+    "mx4t8b0285x2",
+    "mx4te215dj20",
+    "mx4tgqtujnb8"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -2372,7 +2428,9 @@
     "mx2z0r3uwv2x",
     "mx2z36qvdquy",
     "mx2z45as7sll",
-    "mx2z5p1q7330"
+    "mx2z5p1q7330",
+    "mx4te215dj20",
+    "mx4tgqtujnb8"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
