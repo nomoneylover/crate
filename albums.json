@@ -2362,7 +2362,7 @@
     "K-Pop",
     "Pop"
    ],
-   "rating": 0,
+   "rating": 2,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b216dd28f3a2f1d0c415d0141552c40d/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2374,7 +2374,8 @@
    "id": "mx4tgqtujnb8",
    "no": 89,
    "added": "2026-12-01",
-   "addedAt": "2026-12-01 23:53"
+   "addedAt": "2026-12-01 23:53",
+   "updated": "2026-12-02 12:42"
   }
  },
  "boards": [
