@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 90,
+ "seq": 91,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -1150,7 +1150,7 @@
     "electronic",
     "digicore"
    ],
-   "rating": 3,
+   "rating": 3.5,
    "comment": "",
    "cover": "https://lastfm-img.freetls.fastly.net/i/u/ar0/b00527c6ae0cd1d4c9bf3706b130ad56.png",
    "ytm": "",
@@ -1158,7 +1158,8 @@
    "id": "mweofqt1tkdd",
    "no": 45,
    "added": "2026-11-13",
-   "addedAt": "2026-11-13 16:50"
+   "addedAt": "2026-11-13 16:50",
+   "updated": "2026-12-07 00:15"
   },
   "mweojk934c5w": {
    "artist": "Ghost Town DJs",
@@ -2313,7 +2314,7 @@
     "Electro",
     "afro"
    ],
-   "rating": 0,
+   "rating": 2.5,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/dcaaf7eb787f321b4199f8c35f84e336/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2327,7 +2328,7 @@
     "몽환",
     "끈적"
    ],
-   "updated": "2026-12-01 23:48"
+   "updated": "2026-12-07 00:15"
   },
   "mx4te215dj20": {
    "artist": "PLAVE",
@@ -2363,7 +2364,7 @@
     "Pop",
     "R&B"
    ],
-   "rating": 0,
+   "rating": 2,
    "comment": "1번 트랙은 탑라인 넘 좋아서 감탄했는데 갑자기 키업??? 개촌스럽네 빨리 끊으라고;;",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b216dd28f3a2f1d0c415d0141552c40d/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2376,7 +2377,7 @@
    "no": 89,
    "added": "2026-12-01",
    "addedAt": "2026-12-01 23:53",
-   "updated": "2026-12-01 23:55",
+   "updated": "2026-12-07 00:15",
    "tracks": [
     {
      "n": 1,
@@ -2403,6 +2404,24 @@
    "added": "2026-12-06",
    "addedAt": "2026-12-06 21:42",
    "updated": "2026-12-06 22:18"
+  },
+  "mxbzfxqyrfaa": {
+   "artist": "FLO",
+   "title": "Access All Areas",
+   "year": "2024",
+   "tags": [
+    "R&B",
+    "Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7efe5e3a4b81278833d31f1455254d5/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxbzfxqyrfaa",
+   "no": 91,
+   "added": "2026-12-07",
+   "addedAt": "2026-12-07 00:14"
   }
  },
  "boards": [
@@ -2412,7 +2431,8 @@
     "mx4t8b0285x2",
     "mx4te215dj20",
     "mx4tgqtujnb8",
-    "mxbu0itcutbd"
+    "mxbu0itcutbd",
+    "mxbzfxqyrfaa"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
