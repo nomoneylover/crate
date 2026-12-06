@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 89,
+ "seq": 90,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2360,10 +2360,11 @@
    "tags": [
     "Asian Music",
     "K-Pop",
-    "Pop"
+    "Pop",
+    "R&B"
    ],
-   "rating": 2,
-   "comment": "",
+   "rating": 0,
+   "comment": "1번 트랙은 탑라인 넘 좋아서 감탄했는데 갑자기 키업??? 개촌스럽네 빨리 끊으라고;;",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b216dd28f3a2f1d0c415d0141552c40d/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
@@ -2375,7 +2376,33 @@
    "no": 89,
    "added": "2026-12-01",
    "addedAt": "2026-12-01 23:53",
-   "updated": "2026-12-02 12:42"
+   "updated": "2026-12-01 23:55",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Unspecial",
+     "yt": "https://music.youtube.com/watch?v=facbcD1b2B4"
+    }
+   ]
+  },
+  "mxbu0itcutbd": {
+   "artist": "FLO",
+   "title": "THERAPY AT THE CLUB",
+   "year": "2026",
+   "tags": [
+    "Pop",
+    "R&B"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/330cb9747c88715f31f73304fe1d4f6a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxbu0itcutbd",
+   "no": 90,
+   "added": "2026-12-06",
+   "addedAt": "2026-12-06 21:42",
+   "updated": "2026-12-06 22:18"
   }
  },
  "boards": [
@@ -2384,7 +2411,8 @@
    "albumIds": [
     "mx4t8b0285x2",
     "mx4te215dj20",
-    "mx4tgqtujnb8"
+    "mx4tgqtujnb8",
+    "mxbu0itcutbd"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
