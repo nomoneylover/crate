@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 92,
+ "seq": 97,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2394,7 +2394,7 @@
     "Pop",
     "R&B"
    ],
-   "rating": 3.5,
+   "rating": 3,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/330cb9747c88715f31f73304fe1d4f6a/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2403,7 +2403,7 @@
    "no": 90,
    "added": "2026-12-06",
    "addedAt": "2026-12-06 21:42",
-   "updated": "2026-12-06 22:18"
+   "updated": "2026-12-08 12:35"
   },
   "mxbzfxqyrfaa": {
    "artist": "FLO",
@@ -2413,7 +2413,7 @@
     "R&B",
     "Pop"
    ],
-   "rating": 0,
+   "rating": 2.5,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b7efe5e3a4b81278833d31f1455254d5/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2421,7 +2421,8 @@
    "id": "mxbzfxqyrfaa",
    "no": 91,
    "added": "2026-12-07",
-   "addedAt": "2026-12-07 00:14"
+   "addedAt": "2026-12-07 00:14",
+   "updated": "2026-12-08 12:35"
   },
   "mxe4si22bfcm": {
    "artist": "EXO-KASE",
@@ -2443,6 +2444,101 @@
    "added": "2026-12-08",
    "addedAt": "2026-12-08 12:20",
    "updated": "2026-12-08 12:35"
+  },
+  "mxe5eerhhtle": {
+   "artist": "1VERSE",
+   "title": "The 1st Verse",
+   "year": "2025",
+   "tags": [
+    "K-Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/daebbbf4f35f7bfc746a614d2ee66521/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxe5eerhhtle",
+   "no": 93,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 12:37",
+   "updated": "2026-12-08 12:37"
+  },
+  "mxe5hpin5n5o": {
+   "artist": "1VERSE",
+   "title": "Dancing in the Rain",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/eb/38/5aeb3817-e2b6-cbcf-5c9e-ccfdc547d85a/1200220507764.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "몽환",
+    "설렘"
+   ],
+   "id": "mxe5hpin5n5o",
+   "no": 94,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 12:39"
+  },
+  "mxe5ly67lyxl": {
+   "artist": "1VERSE",
+   "title": "LOOP",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 1,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4554c28aa75d60313501d05fa964fe6f/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxe5ly67lyxl",
+   "no": 95,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 12:42"
+  },
+  "mxe5w9f30f9k": {
+   "artist": "Tamia",
+   "title": "A Nu Day",
+   "year": "2000",
+   "tags": [
+    "R&B/Soul"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/8b/bc/e38bbc4e-078b-6e55-9c94-58be9dec221a/mzi.tzroswph.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxe5w9f30f9k",
+   "no": 96,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 12:50"
+  },
+  "mxe5x11tusju": {
+   "artist": "NMIXX",
+   "title": "Fe3O4: FORWARD",
+   "year": "2025",
+   "tags": [
+    "K-Pop",
+    "Pop",
+    "Dance-pop"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/ac/c3/b3acc372-089f-e254-ce76-298ec6f2a2f0/8809928953823_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxe5x11tusju",
+   "no": 97,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 12:51"
   }
  },
  "boards": [
@@ -2454,7 +2550,10 @@
     "mx4tgqtujnb8",
     "mxbu0itcutbd",
     "mxbzfxqyrfaa",
-    "mxe4si22bfcm"
+    "mxe4si22bfcm",
+    "mxe5hpin5n5o",
+    "mxe5ly67lyxl",
+    "mxe5w9f30f9k"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -2501,7 +2600,11 @@
     "mx2z45as7sll",
     "mx2z5p1q7330",
     "mx4te215dj20",
-    "mx4tgqtujnb8"
+    "mx4tgqtujnb8",
+    "mxe5eerhhtle",
+    "mxe5hpin5n5o",
+    "mxe5ly67lyxl",
+    "mxe5x11tusju"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
