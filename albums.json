@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 97,
+ "seq": 98,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2511,7 +2511,7 @@
    "tags": [
     "R&B/Soul"
    ],
-   "rating": 0,
+   "rating": 2,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/8b/bc/e38bbc4e-078b-6e55-9c94-58be9dec221a/mzi.tzroswph.jpg/600x600bb.jpg",
    "ytm": "",
@@ -2519,7 +2519,8 @@
    "id": "mxe5w9f30f9k",
    "no": 96,
    "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:50"
+   "addedAt": "2026-12-08 12:50",
+   "updated": "2026-12-08 13:16"
   },
   "mxe5x11tusju": {
    "artist": "NMIXX",
@@ -2530,7 +2531,7 @@
     "Pop",
     "Dance-pop"
    ],
-   "rating": 1.5,
+   "rating": 2,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/ac/c3/b3acc372-089f-e254-ce76-298ec6f2a2f0/8809928953823_Cover.jpg/600x600bb.jpg",
    "ytm": "",
@@ -2538,7 +2539,27 @@
    "id": "mxe5x11tusju",
    "no": 97,
    "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:51"
+   "addedAt": "2026-12-08 12:51",
+   "updated": "2026-12-08 13:08"
+  },
+  "mxe6qex57te7": {
+   "artist": "Hikaru Utada",
+   "title": "First Love",
+   "year": "2017",
+   "tags": [
+    "Asian Music",
+    "R&B",
+    "japan"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e004947115457f462c63988ece2ba45a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxe6qex57te7",
+   "no": 98,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 13:14"
   }
  },
  "boards": [
@@ -2601,7 +2622,6 @@
     "mx2z5p1q7330",
     "mx4te215dj20",
     "mx4tgqtujnb8",
-    "mxe5eerhhtle",
     "mxe5hpin5n5o",
     "mxe5ly67lyxl",
     "mxe5x11tusju"
