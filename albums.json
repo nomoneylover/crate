@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 91,
+ "seq": 92,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2422,6 +2422,27 @@
    "no": 91,
    "added": "2026-12-07",
    "addedAt": "2026-12-07 00:14"
+  },
+  "mxe4si22bfcm": {
+   "artist": "EXO-KASE",
+   "title": "Waking Up The City - The 1st Mini Album",
+   "year": "2026",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Pop",
+    "Dance-pop"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c674118f609414dd9425fbe4b068cb1b/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxe4si22bfcm",
+   "no": 92,
+   "added": "2026-12-08",
+   "addedAt": "2026-12-08 12:20",
+   "updated": "2026-12-08 12:35"
   }
  },
  "boards": [
@@ -2432,7 +2453,8 @@
     "mx4te215dj20",
     "mx4tgqtujnb8",
     "mxbu0itcutbd",
-    "mxbzfxqyrfaa"
+    "mxbzfxqyrfaa",
+    "mxe4si22bfcm"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
