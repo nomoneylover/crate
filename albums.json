@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 99,
+ "seq": 96,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -1012,7 +1012,7 @@
     "Jazz",
     "electronic"
    ],
-   "rating": 0,
+   "rating": 2,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b65b4e06700fa6e7b895f22f8b207f10/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -1032,7 +1032,8 @@
    "id": "mwao8bwjcl65",
    "no": 40,
    "added": "2026-11-10",
-   "addedAt": "2026-11-10 21:33"
+   "addedAt": "2026-11-10 21:33",
+   "updated": "2026-12-07 13:55"
   },
   "mwe86p3dkgsr": {
    "artist": "dress",
@@ -2067,7 +2068,7 @@
     "K-Pop",
     "Pop"
    ],
-   "rating": 4,
+   "rating": 4.5,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/64/34/4e64344b-3ac6-c503-2c41-257a15401416/192641873096_Cover.jpg/600x600bb.jpg",
    "ytm": "",
@@ -2080,7 +2081,8 @@
    "id": "mx2ywrroix89",
    "no": 80,
    "added": "2026-11-30",
-   "addedAt": "2026-11-30 16:49"
+   "addedAt": "2026-11-30 16:49",
+   "updated": "2026-12-12 00:56"
   },
   "mx2yyewc7viq": {
    "artist": "Kiss of Life",
@@ -2394,7 +2396,7 @@
     "Pop",
     "R&B"
    ],
-   "rating": 3,
+   "rating": 3.5,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/330cb9747c88715f31f73304fe1d4f6a/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2403,7 +2405,7 @@
    "no": 90,
    "added": "2026-12-06",
    "addedAt": "2026-12-06 21:42",
-   "updated": "2026-12-08 12:35"
+   "updated": "2026-12-06 22:18"
   },
   "mxbzfxqyrfaa": {
    "artist": "FLO",
@@ -2413,7 +2415,7 @@
     "R&B",
     "Pop"
    ],
-   "rating": 2.5,
+   "rating": 3,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b7efe5e3a4b81278833d31f1455254d5/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2422,167 +2424,287 @@
    "no": 91,
    "added": "2026-12-07",
    "addedAt": "2026-12-07 00:14",
-   "updated": "2026-12-08 12:35"
-  },
-  "mxe4si22bfcm": {
-   "artist": "EXO-KASE",
-   "title": "Waking Up The City - The 1st Mini Album",
-   "year": "2026",
-   "tags": [
-    "Asian Music",
-    "K-Pop",
-    "Pop",
-    "Dance-pop"
-   ],
-   "rating": 1.5,
-   "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/c674118f609414dd9425fbe4b068cb1b/1000x1000-000000-80-0-0.jpg",
-   "ytm": "",
-   "yt": "",
-   "id": "mxe4si22bfcm",
-   "no": 92,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:20",
-   "updated": "2026-12-08 12:35"
-  },
-  "mxe5eerhhtle": {
-   "artist": "1VERSE",
-   "title": "The 1st Verse",
-   "year": "2025",
-   "tags": [
-    "K-Pop"
-   ],
-   "rating": 0,
-   "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/daebbbf4f35f7bfc746a614d2ee66521/1000x1000-000000-80-0-0.jpg",
-   "ytm": "",
-   "yt": "",
-   "id": "mxe5eerhhtle",
-   "no": 93,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:37",
-   "updated": "2026-12-08 12:37"
-  },
-  "mxe5hpin5n5o": {
-   "artist": "1VERSE",
-   "title": "Dancing in the Rain",
-   "year": "2026",
-   "tags": [
-    "K-Pop",
-    "Pop"
-   ],
-   "rating": 1.5,
-   "comment": "",
-   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/eb/38/5aeb3817-e2b6-cbcf-5c9e-ccfdc547d85a/1200220507764.jpg/600x600bb.jpg",
-   "ytm": "",
-   "yt": "",
    "moods": [
-    "풍성",
-    "몽환",
-    "설렘"
+    "풍성"
    ],
-   "id": "mxe5hpin5n5o",
-   "no": 94,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:39"
+   "tracks": [
+    {
+     "n": 8,
+     "title": "On & On",
+     "yt": "https://music.youtube.com/watch?v=yVKEEsY3dxo"
+    },
+    {
+     "n": 11,
+     "title": "Caught Up",
+     "yt": "https://music.youtube.com/watch?v=cCpwrO23M8M"
+    }
+   ],
+   "updated": "2026-12-07 14:20"
   },
-  "mxe5ly67lyxl": {
-   "artist": "1VERSE",
-   "title": "LOOP",
-   "year": "2026",
+  "mxcsoqge770b": {
+   "artist": "Tyla",
+   "title": "TYLA",
+   "year": "2024",
    "tags": [
-    "K-Pop",
     "Pop"
    ],
-   "rating": 1,
+   "rating": 3.5,
    "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/4554c28aa75d60313501d05fa964fe6f/1000x1000-000000-80-0-0.jpg",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/373ba020e129cca1360301be7dc5701a/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
-   "id": "mxe5ly67lyxl",
-   "no": 95,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:42"
-  },
-  "mxe5w9f30f9k": {
-   "artist": "Tamia",
-   "title": "A Nu Day",
-   "year": "2000",
-   "tags": [
-    "R&B/Soul"
+   "tracks": [
+    {
+     "n": 3,
+     "title": "Water",
+     "yt": "https://music.youtube.com/watch?v=XoiOOiuH8iI"
+    },
+    {
+     "n": 10,
+     "title": "ART",
+     "yt": "https://music.youtube.com/watch?v=mGyN2NMuS4A"
+    }
    ],
-   "rating": 2,
-   "comment": "",
-   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/8b/bc/e38bbc4e-078b-6e55-9c94-58be9dec221a/mzi.tzroswph.jpg/600x600bb.jpg",
-   "ytm": "",
-   "yt": "",
-   "id": "mxe5w9f30f9k",
-   "no": 96,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:50",
-   "updated": "2026-12-08 13:16"
+   "id": "mxcsoqge770b",
+   "no": 92,
+   "added": "2026-12-07",
+   "addedAt": "2026-12-07 13:53"
   },
-  "mxe5x11tusju": {
-   "artist": "NMIXX",
-   "title": "Fe3O4: FORWARD",
-   "year": "2025",
-   "tags": [
-    "K-Pop",
-    "Pop",
-    "Dance-pop"
-   ],
-   "rating": 2,
-   "comment": "",
-   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/ac/c3/b3acc372-089f-e254-ce76-298ec6f2a2f0/8809928953823_Cover.jpg/600x600bb.jpg",
-   "ytm": "",
-   "yt": "",
-   "id": "mxe5x11tusju",
-   "no": 97,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 12:51",
-   "updated": "2026-12-08 13:08"
-  },
-  "mxe6qex57te7": {
-   "artist": "Hikaru Utada",
-   "title": "First Love",
+  "mxcstcqfq0n8": {
+   "artist": "검정치마",
+   "title": "TEAM BABY",
    "year": "2017",
    "tags": [
     "Asian Music",
-    "R&B",
-    "japan"
+    "band",
+    "indie rock",
+    "dream-pop"
+   ],
+   "rating": 5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eb7b43c53f971661c8c9cd2b1bca0c27/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "That's Not Me",
+     "yt": "https://music.youtube.com/watch?v=H25F7LHw3bk"
+    },
+    {
+     "n": 2,
+     "title": "Big Love",
+     "yt": "https://music.youtube.com/watch?v=QJ4fmVJOuxU"
+    },
+    {
+     "n": 3,
+     "title": "Diamond",
+     "yt": "https://music.youtube.com/watch?v=BNLiso1eH28"
+    },
+    {
+     "n": 4,
+     "title": "Love Is All",
+     "yt": "https://music.youtube.com/watch?v=lOSF2vQDPiQ"
+    },
+    {
+     "n": 5,
+     "title": "In My City of Seoul",
+     "yt": "https://music.youtube.com/watch?v=osdysFalds4"
+    },
+    {
+     "n": 6,
+     "title": "Confetti and Balloons",
+     "yt": "https://music.youtube.com/watch?v=Rvvesag40Sk"
+    },
+    {
+     "n": 7,
+     "title": "1:05",
+     "yt": "https://music.youtube.com/watch?v=-_r_Y5nuHlo"
+    },
+    {
+     "n": 8,
+     "title": "Who Do You Love",
+     "yt": "https://music.youtube.com/watch?v=B5cvbwOmfY0"
+    },
+    {
+     "n": 9,
+     "title": "Heya",
+     "yt": "https://music.youtube.com/watch?v=B5cvbwOmfY0"
+    },
+    {
+     "n": 10,
+     "title": "EVERYTHING",
+     "yt": "https://music.youtube.com/watch?v=Aq_gsctWHtQ"
+    }
+   ],
+   "id": "mxcstcqfq0n8",
+   "no": 93,
+   "added": "2026-12-07",
+   "addedAt": "2026-12-07 13:57",
+   "updated": "2026-12-12 00:53"
+  },
+  "mxcsu9xbql3z": {
+   "artist": "검정치마",
+   "title": "THIRSTY",
+   "year": "2019",
+   "tags": [
+    "Asian Music",
+    "rock",
+    "indie",
+    "bedroom-pop"
+   ],
+   "rating": 5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ba72ed129289a327e89332392179bdfe/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "쓸쓸",
+    "거친"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Wrong question",
+     "yt": "https://music.youtube.com/watch?v=bi3lPMmK7Vk"
+    },
+    {
+     "n": 2,
+     "title": "Lester Burnham",
+     "yt": "https://music.youtube.com/watch?v=N2qYepAHAO0"
+    },
+    {
+     "n": 4,
+     "title": "Sangsu station",
+     "yt": "https://music.youtube.com/watch?v=c6AMq4708jc"
+    },
+    {
+     "n": 7,
+     "title": "Holiday",
+     "yt": "https://music.youtube.com/watch?v=JuKu0ewBKG8"
+    },
+    {
+     "n": 8,
+     "title": "Put me on drugs",
+     "yt": "https://music.youtube.com/watch?v=xfpsnHkoyK4"
+    },
+    {
+     "n": 9,
+     "title": "Hawaiian black sand",
+     "yt": "https://music.youtube.com/watch?v=b4Cy1OkrgUo"
+    },
+    {
+     "n": 10,
+     "title": "Thinner than water",
+     "yt": "https://music.youtube.com/watch?v=l3BhhlRjlsI"
+    },
+    {
+     "n": 11,
+     "title": "My shadow",
+     "yt": "https://music.youtube.com/watch?v=VW3pnfyyZf4"
+    },
+    {
+     "n": 12,
+     "title": "Blood and thirst (king of hurts)",
+     "yt": "https://music.youtube.com/watch?v=liLuJHShuN4"
+    }
+   ],
+   "id": "mxcsu9xbql3z",
+   "no": 94,
+   "added": "2026-12-07",
+   "addedAt": "2026-12-07 13:57",
+   "updated": "2026-12-12 00:53"
+  },
+  "mxcsvw80zr8f": {
+   "artist": "검정치마",
+   "title": "201 (Special Edition)",
+   "year": "2010",
+   "tags": [
+    "Asian Music",
+    "rock",
+    "punk",
+    "band"
    ],
    "rating": 4,
    "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/e004947115457f462c63988ece2ba45a/1000x1000-000000-80-0-0.jpg",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ad43155ca2c06dcc1394fb60705ffa1/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
-   "id": "mxe6qex57te7",
-   "no": 98,
-   "added": "2026-12-08",
-   "addedAt": "2026-12-08 13:14"
+   "moods": [
+    "거친"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Want Your Love",
+     "yt": "https://music.youtube.com/watch?v=vOOYsBhzTKg"
+    },
+    {
+     "n": 3,
+     "title": "Puppy",
+     "yt": "https://music.youtube.com/watch?v=YcG3FGwEdMg"
+    },
+    {
+     "n": 5,
+     "title": "Antifreeze",
+     "yt": "https://music.youtube.com/watch?v=PGADim6UzHE"
+    },
+    {
+     "n": 8,
+     "title": "Le Fou Muet",
+     "yt": "https://music.youtube.com/watch?v=xvAkoEm688M"
+    },
+    {
+     "n": 10,
+     "title": "Kiss And Tell",
+     "yt": "https://music.youtube.com/watch?v=VBp8mKVw73E"
+    },
+    {
+     "n": 12,
+     "title": "Fling; Fig From France",
+     "yt": "https://music.youtube.com/watch?v=WXV0fhnGAuw"
+    },
+    {
+     "n": 13,
+     "title": "I Like Watching You Go",
+     "yt": "https://music.youtube.com/watch?v=IqaH1xQ9Wmg"
+    }
+   ],
+   "id": "mxcsvw80zr8f",
+   "no": 95,
+   "added": "2026-12-07",
+   "addedAt": "2026-12-07 13:58",
+   "updated": "2026-12-07 13:59"
   },
-  "mxj60viaigcm": {
-   "artist": "YUNA",
-   "title": "Ice Cream",
+  "mxj63g4xoqu2": {
+   "artist": "aespa",
+   "title": "KISS N TELL",
    "year": "2026",
    "tags": [
     "K-Pop",
     "Dance-pop"
    ],
-   "rating": 2,
-   "comment": "맥아리와 컨셉이 없는 jyp식 보컬의 무색무취한 앨범. 무난한 보컬을 살리기 위해선 컨셉츄얼한 사운드가 맞지 않을까 싶다.",
-   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/35/f5/1735f57e-d24c-4e4e-8740-c600d2a47119/8809928958415_Cover.jpg/600x600bb.jpg",
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/e5/1c/47e51c1f-8153-3f2f-11ed-781b1dbe5cac/1200214475819.jpg/600x600bb.jpg",
    "ytm": "",
    "yt": "",
    "moods": [
-    "몽환",
     "풍성",
-    "설렘"
+    "몽환"
    ],
-   "id": "mxj60viaigcm",
-   "no": 99,
+   "tracks": [
+    {
+     "n": 1,
+     "title": "KISS N TELL",
+     "yt": "https://music.youtube.com/watch?v=W8rk7Et1290"
+    }
+   ],
+   "id": "mxj63g4xoqu2",
+   "no": 96,
    "added": "2026-12-12",
-   "addedAt": "2026-12-12 00:53"
+   "addedAt": "2026-12-12 00:55"
   }
  },
  "boards": [
@@ -2594,11 +2716,8 @@
     "mx4tgqtujnb8",
     "mxbu0itcutbd",
     "mxbzfxqyrfaa",
-    "mxe4si22bfcm",
-    "mxe5hpin5n5o",
-    "mxe5ly67lyxl",
-    "mxe5w9f30f9k",
-    "mxj60viaigcm"
+    "mxcsoqge770b",
+    "mxj63g4xoqu2"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -2646,10 +2765,7 @@
     "mx2z5p1q7330",
     "mx4te215dj20",
     "mx4tgqtujnb8",
-    "mxe5hpin5n5o",
-    "mxe5ly67lyxl",
-    "mxe5x11tusju",
-    "mxj60viaigcm"
+    "mxj63g4xoqu2"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
