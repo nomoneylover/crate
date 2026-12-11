@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 98,
+ "seq": 99,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2560,6 +2560,29 @@
    "no": 98,
    "added": "2026-12-08",
    "addedAt": "2026-12-08 13:14"
+  },
+  "mxj60viaigcm": {
+   "artist": "YUNA",
+   "title": "Ice Cream",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "Dance-pop"
+   ],
+   "rating": 2,
+   "comment": "맥아리와 컨셉이 없는 jyp식 보컬의 무색무취한 앨범. 무난한 보컬을 살리기 위해선 컨셉츄얼한 사운드가 맞지 않을까 싶다.",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/35/f5/1735f57e-d24c-4e4e-8740-c600d2a47119/8809928958415_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "풍성",
+    "설렘"
+   ],
+   "id": "mxj60viaigcm",
+   "no": 99,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 00:53"
   }
  },
  "boards": [
@@ -2574,7 +2597,8 @@
     "mxe4si22bfcm",
     "mxe5hpin5n5o",
     "mxe5ly67lyxl",
-    "mxe5w9f30f9k"
+    "mxe5w9f30f9k",
+    "mxj60viaigcm"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -2624,7 +2648,8 @@
     "mx4tgqtujnb8",
     "mxe5hpin5n5o",
     "mxe5ly67lyxl",
-    "mxe5x11tusju"
+    "mxe5x11tusju",
+    "mxj60viaigcm"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
