@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 96,
+ "seq": 98,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2706,6 +2706,58 @@
    "added": "2026-12-12",
    "addedAt": "2026-12-12 00:55",
    "updated": "2026-12-12 13:23"
+  },
+  "mxjwu9kxwy37": {
+   "artist": "YUNA",
+   "title": "Ice Cream",
+   "year": "2026",
+   "tags": [
+    "K-Pop"
+   ],
+   "rating": 1,
+   "comment": "무색무취의 JYP식 보컬을 살리려면 컨셉츄얼한 사운드가 필요하다",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/35/f5/1735f57e-d24c-4e4e-8740-c600d2a47119/8809928958415_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxjwu9kxwy37",
+   "no": 97,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 13:24"
+  },
+  "mxjwz39vroz3": {
+   "artist": "KiiiKiii",
+   "title": "Delulu Pack",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "garage",
+    "Disco"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/b4/81/1cb481b3-9b5b-83bf-e047-41e3089b0653/199806885123.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "거친"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Delulu",
+     "yt": "https://music.youtube.com/watch?v=BTlj6Sls7KE"
+    },
+    {
+     "n": 2,
+     "title": "404 (New Era)",
+     "yt": "https://music.youtube.com/watch?v=zhHB4dZTChw"
+    }
+   ],
+   "id": "mxjwz39vroz3",
+   "no": 98,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 13:27"
   }
  },
  "boards": [
@@ -2766,7 +2818,8 @@
     "mx2z5p1q7330",
     "mx4te215dj20",
     "mx4tgqtujnb8",
-    "mxj63g4xoqu2"
+    "mxj63g4xoqu2",
+    "mxjwz39vroz3"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
