@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 101,
+ "seq": 102,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2823,6 +2823,24 @@
    "no": 101,
    "added": "2026-12-12",
    "addedAt": "2026-12-12 14:18"
+  },
+  "mxjywwjhaf6n": {
+   "artist": "Don Toliver",
+   "title": "NITROUS",
+   "year": "2026",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "rating": 2,
+   "comment": "갈수록 힘이 빠지는 트랙리스트. 트랙을 4개는 줄였어도 됐을 듯 하다.",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/72/ff/6a72ffb8-10dc-4bea-5c33-31364776a3e2/075679547286.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxjywwjhaf6n",
+   "no": 102,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 14:22",
+   "updated": "2026-12-12 15:02"
   }
  },
  "boards": [
@@ -2837,7 +2855,8 @@
     "mxcsoqge770b",
     "mxj63g4xoqu2",
     "mxjxeeicldm9",
-    "mxjysdy9zv6h"
+    "mxjysdy9zv6h",
+    "mxjywwjhaf6n"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
