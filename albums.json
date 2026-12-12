@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 100,
+ "seq": 101,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2800,6 +2800,29 @@
    "added": "2026-12-12",
    "addedAt": "2026-12-12 13:39",
    "updated": "2026-12-12 13:58"
+  },
+  "mxjysdy9zv6h": {
+   "artist": "Hades",
+   "title": "MEGA PIECE HARMONY",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "J-Pop"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fc5be91315eeba5c0e4bab01b714713/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "몽환"
+   ],
+   "id": "mxjysdy9zv6h",
+   "no": 101,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 14:18"
   }
  },
  "boards": [
@@ -2813,7 +2836,8 @@
     "mxbzfxqyrfaa",
     "mxcsoqge770b",
     "mxj63g4xoqu2",
-    "mxjxeeicldm9"
+    "mxjxeeicldm9",
+    "mxjysdy9zv6h"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -2863,7 +2887,8 @@
     "mx4tgqtujnb8",
     "mxj63g4xoqu2",
     "mxjwz39vroz3",
-    "mxjxeeicldm9"
+    "mxjxeeicldm9",
+    "mxjysdy9zv6h"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
