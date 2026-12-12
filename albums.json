@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 98,
+ "seq": 100,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2758,6 +2758,48 @@
    "no": 98,
    "added": "2026-12-12",
    "addedAt": "2026-12-12 13:27"
+  },
+  "mxjwzw8068ir": {
+   "artist": "CHAERYEONG",
+   "title": "Lovesick",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 1.5,
+   "comment": "개성없는 보컬로 pop음악을 하면",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/62/74/8a627444-d2e0-7437-9c09-b109cbc06219/8809928956626_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxjwzw8068ir",
+   "no": 99,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 13:28",
+   "updated": "2026-12-12 13:36"
+  },
+  "mxjxeeicldm9": {
+   "artist": "ましろ",
+   "title": "24/11",
+   "year": "2026",
+   "tags": [
+    "ダンス",
+    "K-Pop",
+    "afro"
+   ],
+   "rating": 1.5,
+   "comment": "무색무취",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/95/31/269531f1-3660-b194-7425-d42ac966b38a/26UM1IM04164.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환"
+   ],
+   "id": "mxjxeeicldm9",
+   "no": 100,
+   "added": "2026-12-12",
+   "addedAt": "2026-12-12 13:39",
+   "updated": "2026-12-12 13:58"
   }
  },
  "boards": [
@@ -2770,7 +2812,8 @@
     "mxbu0itcutbd",
     "mxbzfxqyrfaa",
     "mxcsoqge770b",
-    "mxj63g4xoqu2"
+    "mxj63g4xoqu2",
+    "mxjxeeicldm9"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -2819,7 +2862,8 @@
     "mx4te215dj20",
     "mx4tgqtujnb8",
     "mxj63g4xoqu2",
-    "mxjwz39vroz3"
+    "mxjwz39vroz3",
+    "mxjxeeicldm9"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
