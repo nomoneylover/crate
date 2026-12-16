@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 102,
+ "seq": 103,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2841,6 +2841,25 @@
    "added": "2026-12-12",
    "addedAt": "2026-12-12 14:22",
    "updated": "2026-12-12 15:02"
+  },
+  "mxppyjnhtb08": {
+   "artist": "code kunst",
+   "title": "prank star",
+   "year": "2026",
+   "tags": [
+    "Pop",
+    "R&B",
+    "hip-hop"
+   ],
+   "rating": 1.5,
+   "comment": "어벤져스급 멤버들로 끓여낸 무색무취의 맹탕",
+   "cover": "",
+   "ytm": "",
+   "yt": "",
+   "id": "mxppyjnhtb08",
+   "no": 103,
+   "added": "2026-12-16",
+   "addedAt": "2026-12-16 14:58"
   }
  },
  "boards": [
@@ -2856,7 +2875,8 @@
     "mxj63g4xoqu2",
     "mxjxeeicldm9",
     "mxjysdy9zv6h",
-    "mxjywwjhaf6n"
+    "mxjywwjhaf6n",
+    "mxppyjnhtb08"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
