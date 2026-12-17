@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 103,
+ "seq": 104,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2861,6 +2861,24 @@
    "added": "2026-12-16",
    "addedAt": "2026-12-16 14:58",
    "updated": "2026-12-16 15:27"
+  },
+  "mxrlsdgty3fv": {
+   "artist": "DEAN",
+   "title": "2:22",
+   "year": "2026",
+   "tags": [
+    "Rap/Hip Hop",
+    "R&B"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5555187a695a8b352209294e27be320/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxrlsdgty3fv",
+   "no": 104,
+   "added": "2026-12-17",
+   "addedAt": "2026-12-17 22:36"
   }
  },
  "boards": [
