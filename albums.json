@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 104,
+ "seq": 106,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2870,15 +2870,51 @@
     "Rap/Hip Hop",
     "R&B"
    ],
-   "rating": 0,
-   "comment": "",
+   "rating": 3,
+   "comment": "이젠 경지에 다다른 느낌. 트랙 내에서 자유로이 노는 모습이 경이롭지만 꽂히진 않는다.",
    "cover": "https://cdn-images.dzcdn.net/images/cover/b5555187a695a8b352209294e27be320/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
    "id": "mxrlsdgty3fv",
    "no": 104,
    "added": "2026-12-17",
-   "addedAt": "2026-12-17 22:36"
+   "addedAt": "2026-12-17 22:36",
+   "updated": "2026-12-17 22:50"
+  },
+  "mxrmg6x5rrbx": {
+   "artist": "lil moshpit",
+   "title": "anti hero",
+   "year": "2026",
+   "tags": [
+    "hip-hop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "",
+   "ytm": "",
+   "yt": "",
+   "id": "mxrmg6x5rrbx",
+   "no": 105,
+   "added": "2026-12-17",
+   "addedAt": "2026-12-17 22:55"
+  },
+  "mxrml6bkeemn": {
+   "artist": "Mazzy Star",
+   "title": "So Tonight That I Might See",
+   "year": "1993",
+   "tags": [
+    "ロック",
+    "Rock"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d3703e81301662626cc06a8b2843c78/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxrml6bkeemn",
+   "no": 106,
+   "added": "2026-12-17",
+   "addedAt": "2026-12-17 22:59"
   }
  },
  "boards": [
@@ -2895,7 +2931,10 @@
     "mxjxeeicldm9",
     "mxjysdy9zv6h",
     "mxjywwjhaf6n",
-    "mxppyjnhtb08"
+    "mxppyjnhtb08",
+    "mxrlsdgty3fv",
+    "mxrmg6x5rrbx",
+    "mxrml6bkeemn"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
