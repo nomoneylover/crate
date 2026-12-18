@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 106,
+ "seq": 107,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2904,9 +2904,10 @@
    "year": "1993",
    "tags": [
     "ロック",
-    "Rock"
+    "Rock",
+    "Alternative"
    ],
-   "rating": 0,
+   "rating": 3,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/5d3703e81301662626cc06a8b2843c78/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -2914,7 +2915,34 @@
    "id": "mxrml6bkeemn",
    "no": 106,
    "added": "2026-12-17",
-   "addedAt": "2026-12-17 22:59"
+   "addedAt": "2026-12-17 22:59",
+   "moods": [
+    "나른",
+    "몽환"
+   ],
+   "updated": "2026-12-18 12:54"
+  },
+  "mxspro0w0g8q": {
+   "artist": "ハナエ",
+   "title": "Jyukkai Quiz",
+   "year": "2013",
+   "tags": [
+    "J-Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/67/eb/ec/67ebecf5-3015-9f85-b864-8187ad3055a0/00600406379429.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "몽환",
+    "나른"
+   ],
+   "id": "mxspro0w0g8q",
+   "no": 107,
+   "added": "2026-12-18",
+   "addedAt": "2026-12-18 17:16"
   }
  },
  "boards": [
@@ -2934,7 +2962,8 @@
     "mxppyjnhtb08",
     "mxrlsdgty3fv",
     "mxrmg6x5rrbx",
-    "mxrml6bkeemn"
+    "mxrml6bkeemn",
+    "mxspro0w0g8q"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
