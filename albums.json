@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 107,
+ "seq": 108,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2945,6 +2945,29 @@
    "added": "2026-12-18",
    "addedAt": "2026-12-18 17:16",
    "updated": "2026-12-18 17:30"
+  },
+  "mxuk3nogs19j": {
+   "artist": "The Sundays",
+   "title": "Blind",
+   "year": "1992",
+   "tags": [
+    "rock",
+    "Pop",
+    "Alternative"
+   ],
+   "rating": 3.5,
+   "comment": "통기타 스트로크, 모듈레이션 걸린 클린톤 기타, 셰이커, 청량한 여자 목소리. 필승조합.",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/f5/4f/9af54ff7-150c-1877-eabc-15c2bd87f830/00720642447925.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxuk3nogs19j",
+   "no": 108,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 00:12",
+   "moods": [
+    "몽환"
+   ],
+   "updated": "2026-12-20 00:40"
   }
  },
  "boards": [
@@ -2965,7 +2988,8 @@
     "mxrlsdgty3fv",
     "mxrmg6x5rrbx",
     "mxrml6bkeemn",
-    "mxspro0w0g8q"
+    "mxspro0w0g8q",
+    "mxuk3nogs19j"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
