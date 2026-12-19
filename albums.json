@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 108,
+ "seq": 109,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2968,6 +2968,21 @@
     "몽환"
    ],
    "updated": "2026-12-20 00:40"
+  },
+  "mxumcui1en6m": {
+   "artist": "Siouxsie And The Banshees",
+   "title": "The Rapture (Remastered / Expanded)",
+   "year": "",
+   "tags": [],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/536e68b26bb696909811ddf9d3566e21/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxumcui1en6m",
+   "no": 109,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 01:16"
   }
  },
  "boards": [
@@ -2989,7 +3004,8 @@
     "mxrmg6x5rrbx",
     "mxrml6bkeemn",
     "mxspro0w0g8q",
-    "mxuk3nogs19j"
+    "mxuk3nogs19j",
+    "mxumcui1en6m"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
