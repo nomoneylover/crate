@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 115,
+ "seq": 116,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3162,6 +3162,29 @@
    "no": 115,
    "added": "2026-12-20",
    "addedAt": "2026-12-20 23:43"
+  },
+  "mxvyldh8ex66": {
+   "artist": "Hearts2Hearts",
+   "title": "RUDE!",
+   "year": "2026",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "house"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da53678166431bddcbc470712bd43fa7/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "청량",
+    "여름"
+   ],
+   "id": "mxvyldh8ex66",
+   "no": 116,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:46"
   }
  },
  "boards": [
@@ -3241,7 +3264,8 @@
     "mxvydpaf0pvs",
     "mxvyer52ooq3",
     "mxvyfdd8z27j",
-    "mxvyi4mfh01i"
+    "mxvyi4mfh01i",
+    "mxvyldh8ex66"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
