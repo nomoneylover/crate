@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 116,
+ "seq": 117,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3185,6 +3185,43 @@
    "no": 116,
    "added": "2026-12-20",
    "addedAt": "2026-12-20 23:46"
+  },
+  "mxvym8k09735": {
+   "artist": "Sheena Ringo",
+   "title": "Muzai Moratorium -Innocence Moratorium-",
+   "year": "2015",
+   "tags": [
+    "Asian Music",
+    "J-Pop",
+    "japan",
+    "band"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/998fe24a29474d982f666006703c1225/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "모던",
+    "거친",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Tadashii Machi -Correct City-",
+     "yt": ""
+    },
+    {
+     "n": 3,
+     "title": "Marunouchi Sadistic",
+     "yt": ""
+    }
+   ],
+   "id": "mxvym8k09735",
+   "no": 117,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:47"
   }
  },
  "boards": [
