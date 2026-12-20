@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 111,
+ "seq": 115,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3047,6 +3047,121 @@
    "no": 111,
    "added": "2026-12-20",
    "addedAt": "2026-12-20 23:39"
+  },
+  "mxvydpaf0pvs": {
+   "artist": "XG",
+   "title": "THE CORE - 核",
+   "year": "2026",
+   "tags": [
+    "Pop"
+   ],
+   "rating": 2.5,
+   "comment": "방향성을 잃은듯한 앨범. 뒤늦게 대중성을 챙기려다간 모두 잃는 수가",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ab6feda9f71c870beb68e56ae335021a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 6,
+     "title": "HYPNOTIZE",
+     "yt": ""
+    }
+   ],
+   "id": "mxvydpaf0pvs",
+   "no": 112,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:40"
+  },
+  "mxvyer52ooq3": {
+   "artist": "SEULGI",
+   "title": "Accidentally On Purpose - The 2nd Mini Album",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "rock"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/31f1c013bf1bc9d9e7977c39f53de205/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxvyer52ooq3",
+   "no": 113,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:41"
+  },
+  "mxvyfdd8z27j": {
+   "artist": "SEULGI",
+   "title": "28 Reasons - The 1st Mini Album",
+   "year": "2022",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1db558788a46f9aca307457ee3df0c8/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "28 Reasons",
+     "yt": ""
+    }
+   ],
+   "id": "mxvyfdd8z27j",
+   "no": 114,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:41"
+  },
+  "mxvyi4mfh01i": {
+   "artist": "LISA",
+   "title": "Alter Ego",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Pop",
+    "hip-hop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e87690a458cb1629014434230b84001/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "거친",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Born Again (feat. Doja Cat & RAYE)",
+     "yt": ""
+    },
+    {
+     "n": 3,
+     "title": "Elastigirl",
+     "yt": ""
+    },
+    {
+     "n": 5,
+     "title": "New Woman (feat. ROSALÍA)",
+     "yt": ""
+    },
+    {
+     "n": 6,
+     "title": "FXCK UP THE WORLD (feat. Future)",
+     "yt": ""
+    }
+   ],
+   "id": "mxvyi4mfh01i",
+   "no": 115,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:43"
   }
  },
  "boards": [
@@ -3122,7 +3237,11 @@
     "mxjxeeicldm9",
     "mxjysdy9zv6h",
     "mxvybiivw55f",
-    "mxvycppa366r"
+    "mxvycppa366r",
+    "mxvydpaf0pvs",
+    "mxvyer52ooq3",
+    "mxvyfdd8z27j",
+    "mxvyi4mfh01i"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
