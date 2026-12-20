@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 109,
+ "seq": 111,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -2983,6 +2983,70 @@
    "no": 109,
    "added": "2026-12-20",
    "addedAt": "2026-12-20 01:16"
+  },
+  "mxvybiivw55f": {
+   "artist": "XG",
+   "title": "AWE",
+   "year": "2024",
+   "tags": [
+    "Pop",
+    "K-Pop",
+    "hip-hop",
+    "garage"
+   ],
+   "rating": 3.5,
+   "comment": "K-pop이 넘지 못할 신선함을 k-pop 포맷으로 실현하기",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/38172bb02ecc6ebeb207f8b95ab42930/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "HOWL",
+     "yt": ""
+    },
+    {
+     "n": 2,
+     "title": "HOWLING",
+     "yt": ""
+    }
+   ],
+   "id": "mxvybiivw55f",
+   "no": 110,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:38"
+  },
+  "mxvycppa366r": {
+   "artist": "XG",
+   "title": "GRL GVNG",
+   "year": "2023",
+   "tags": [
+    "Rap/Hip Hop",
+    "K-Pop"
+   ],
+   "rating": 4,
+   "comment": "K-pop의 한 갈래를 탄생시킨 느낌. 컨셉츄얼의 끝판왕",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61992455a5e7f5937e6117f12df0f11d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "거친",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "GRL GVNG",
+     "yt": ""
+    }
+   ],
+   "id": "mxvycppa366r",
+   "no": 111,
+   "added": "2026-12-20",
+   "addedAt": "2026-12-20 23:39"
   }
  },
  "boards": [
@@ -3056,7 +3120,9 @@
     "mxj63g4xoqu2",
     "mxjwz39vroz3",
     "mxjxeeicldm9",
-    "mxjysdy9zv6h"
+    "mxjysdy9zv6h",
+    "mxvybiivw55f",
+    "mxvycppa366r"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
