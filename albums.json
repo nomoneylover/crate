@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 124,
+ "seq": 128,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3421,6 +3421,99 @@
    "no": 124,
    "added": "2026-12-21",
    "addedAt": "2026-12-21 16:25"
+  },
+  "mxwyoeei17xw": {
+   "artist": "NCT",
+   "title": "NCT RESONANCE Pt. 2 - The 2nd Album",
+   "year": "2020",
+   "tags": [
+    "Pop",
+    "K-Pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/606ac5bcdec0535ee08aa83e504a6d58/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "90's Love",
+     "yt": "https://music.youtube.com/watch?v=A5H8zBb3iao"
+    },
+    {
+     "n": 2,
+     "title": "Misfit",
+     "yt": "https://music.youtube.com/watch?v=doZn1HNT0Zg"
+    }
+   ],
+   "id": "mxwyoeei17xw",
+   "no": 125,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 16:36"
+  },
+  "mxwyom66bv4f": {
+   "artist": "NCT",
+   "title": "NCT RESONANCE Pt.1 - The 2nd Album",
+   "year": "2020",
+   "tags": [
+    "Pop",
+    "K-Pop"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d0039038de79ac470122c992785f9e31/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxwyom66bv4f",
+   "no": 126,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 16:36"
+  },
+  "mxwyp1dttkj4": {
+   "artist": "NCT 127",
+   "title": "NCT #127 CHERRY BOMB – The 3rd Mini Album",
+   "year": "2017",
+   "tags": [
+    "Asian Music",
+    "Pop",
+    "K-Pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93967daf4d4ea9c1c5d63619bb5cd009/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Cherry Bomb",
+     "yt": "https://music.youtube.com/watch?v=PCOf_gkIFuY"
+    }
+   ],
+   "id": "mxwyp1dttkj4",
+   "no": 127,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 16:36"
+  },
+  "mxwypuglvewv": {
+   "artist": "NCT 127",
+   "title": "BLINGY - The 7th Album",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "dubstep",
+    "rage"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/c2/8f/33c28f18-5ecc-8a39-cf52-9756fa1b6efb/888735956515_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxwypuglvewv",
+   "no": 128,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 16:37"
   }
  },
  "boards": [
@@ -3507,7 +3600,11 @@
     "mxwy88qewjdj",
     "mxwy9bk51s0t",
     "mxwy9vvloq7c",
-    "mxwyaazzundw"
+    "mxwyaazzundw",
+    "mxwyoeei17xw",
+    "mxwyom66bv4f",
+    "mxwyp1dttkj4",
+    "mxwypuglvewv"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
