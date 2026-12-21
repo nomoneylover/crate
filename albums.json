@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 128,
+ "seq": 130,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3514,6 +3514,80 @@
    "no": 128,
    "added": "2026-12-21",
    "addedAt": "2026-12-21 16:37"
+  },
+  "mxwz5esdguv3": {
+   "artist": "ILLIT",
+   "title": "SUPER REAL ME",
+   "year": "2024",
+   "tags": [
+    "K-Pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3e/49/1e/3e491e43-4961-21ab-2abe-37fb1c0feb40/196922879227_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "청량",
+    "몽환",
+    "따뜻"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "Magnetic",
+     "yt": "https://music.youtube.com/watch?v=Vk5-c_v4gMU"
+    },
+    {
+     "n": 4,
+     "title": "Lucky Girl Syndrome",
+     "yt": "https://music.youtube.com/watch?v=UCmgGZbfjmk"
+    }
+   ],
+   "id": "mxwz5esdguv3",
+   "no": 129,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 16:49"
+  },
+  "mxwz5vyfj1pu": {
+   "artist": "CORTIS",
+   "title": "GREENGREEN_playextended",
+   "year": "2026",
+   "tags": [
+    "K-Pop",
+    "hip-hop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/db/df/99dbdf86-b7f8-86ce-e8da-4ddd845f1bdc/823375359456_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "TNT",
+     "yt": "https://music.youtube.com/watch?v=kRpaqR5sbf0"
+    },
+    {
+     "n": 2,
+     "title": "REDRED",
+     "yt": "https://music.youtube.com/watch?v=U6BDbXIah-Y"
+    },
+    {
+     "n": 3,
+     "title": "ACAI",
+     "yt": "https://music.youtube.com/watch?v=nCElUD0jvgo"
+    },
+    {
+     "n": 4,
+     "title": "YOUNGCREATORCREW",
+     "yt": "https://music.youtube.com/watch?v=tCSBgOIA63M"
+    }
+   ],
+   "id": "mxwz5vyfj1pu",
+   "no": 130,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 16:50"
   }
  },
  "boards": [
@@ -3604,7 +3678,9 @@
     "mxwyoeei17xw",
     "mxwyom66bv4f",
     "mxwyp1dttkj4",
-    "mxwypuglvewv"
+    "mxwypuglvewv",
+    "mxwz5esdguv3",
+    "mxwz5vyfj1pu"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
