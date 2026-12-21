@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 118,
+ "seq": 120,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3244,6 +3244,46 @@
    "no": 118,
    "added": "2026-12-21",
    "addedAt": "2026-12-21 14:49"
+  },
+  "mxwuvhcv79mq": {
+   "artist": "Rejjie Snow",
+   "title": "PEACE 2 DA WORLD",
+   "year": "2024",
+   "tags": [
+    "Rap/Hip Hop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/96873424ab2ca9a44ec29a63b7ccef00/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxwuvhcv79mq",
+   "no": 119,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 14:50"
+  },
+  "mxwvgglvldsc": {
+   "artist": "권오선",
+   "title": "숨, 을",
+   "year": "",
+   "tags": [
+    "R&B",
+    "ballad"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "풍성",
+    "나른"
+   ],
+   "id": "mxwvgglvldsc",
+   "no": 120,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 15:06"
   }
  },
  "boards": [
@@ -3267,7 +3307,8 @@
     "mxspro0w0g8q",
     "mxuk3nogs19j",
     "mxumcui1en6m",
-    "mxwuu94spwkd"
+    "mxwuu94spwkd",
+    "mxwvgglvldsc"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
