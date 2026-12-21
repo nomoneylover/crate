@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 117,
+ "seq": 118,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3222,6 +3222,28 @@
    "no": 117,
    "added": "2026-12-20",
    "addedAt": "2026-12-20 23:47"
+  },
+  "mxwuu94spwkd": {
+   "artist": "Paul Blanco",
+   "title": "24h",
+   "year": "2026",
+   "tags": [
+    "R&B"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3888f65baea48033025d08731512809/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "쓸쓸",
+    "몽환",
+    "나른"
+   ],
+   "id": "mxwuu94spwkd",
+   "no": 118,
+   "added": "2026-12-21",
+   "addedAt": "2026-12-21 14:49"
   }
  },
  "boards": [
@@ -3244,7 +3266,8 @@
     "mxrml6bkeemn",
     "mxspro0w0g8q",
     "mxuk3nogs19j",
-    "mxumcui1en6m"
+    "mxumcui1en6m",
+    "mxwuu94spwkd"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
