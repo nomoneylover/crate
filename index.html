@@ -520,11 +520,12 @@ span.glink.red{cursor:default;text-decoration:none}
     const nonLatin = /[^\u0000-ɏ]/.test(q); // Hangul/Japanese query: catalogs often list the romanized name
     const dzAlbums = (dzAlb && dzAlb.data) || [];
     const count = {}; dzAlbums.forEach(a => { const n = a.artist && a.artist.name; if (n) count[n] = (count[n] || 0) + 1; });
-    const artists = ((dzArt && dzArt.data) || []).filter(a => {
+    const artists = ((dzArt && dzArt.data) || []).filter((a, idx) => {
       const na = norm(a.name);
       if (!na) return false;
       if (na === nq || na.includes(nq) || (na.length >= 3 && nq.includes(na))) return true;
-      return nonLatin && (count[a.name] || 0) >= 3;
+      // Hangul query (방탄소년단, 아일릿): Deezer's artist search knows the Korean alias and ranks the act first
+      return nonLatin && (idx === 0 || (count[a.name] || 0) >= 3);
     }).sort((x, y) => (norm(y.name) === nq) - (norm(x.name) === nq) || (y.nb_fan || 0) - (x.nb_fan || 0))
       .slice(0, 6).map(a => ({ src: 'dz', id: a.id, name: a.name, n: a.nb_album || 0 }));
     const lfArtists = ((lfArt && lfArt.results && lfArt.results.artistmatches && lfArt.results.artistmatches.artist) || [])
@@ -540,7 +541,14 @@ span.glink.red{cursor:default;text-decoration:none}
       song: r.wrapperType === 'track' ? (r.trackName || '') : '', itc: r.collectionId
     });
     const lfAlbums = (lfAlb && lfAlb.results && lfAlb.results.albummatches && lfAlb.results.albummatches.album) || [];
+    // Hangul query: album search misses romanized names, so pull the top matched artist's discography in.
+    let hangulAlbums = [];
+    const topDz = artists.find(a => a.src === 'dz');
+    if (nonLatin && topDz && !dzAlbums.some(a => a.artist && alias.has(norm(a.artist.name)))) {
+      hangulAlbums = await artistAlbums('dz', topDz.id, topDz.name).catch(() => []);
+    }
     const all = [
+      ...hangulAlbums,
       ...dzAlbums.map(a => fromDz(a)),
       ...its.flatMap(x => (x && x.results) || []).filter(r => r.collectionId && r.artworkUrl100).map(fromIt),
       ...lfAlbums.map(a => fromLf(a))
