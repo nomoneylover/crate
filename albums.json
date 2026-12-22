@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 130,
+ "seq": 132,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3588,6 +3588,54 @@
    "no": 130,
    "added": "2026-12-21",
    "addedAt": "2026-12-21 16:50"
+  },
+  "mxylug10hcd7": {
+   "artist": "aespa",
+   "title": "LEMONADE - The 2nd Album",
+   "year": "2026",
+   "tags": [
+    "Asian Music",
+    "hip-hop",
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67e133716012e6d8e203c7133a23a016/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "공격적",
+    "거친",
+    "모던"
+   ],
+   "id": "mxylug10hcd7",
+   "no": 131,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:12"
+  },
+  "mxylv4jwun0h": {
+   "artist": "aespa",
+   "title": "Rich Man - The 6th Mini Album",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "rock",
+    "K-Pop"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/253a8b1345a3b89c3c862b51da8e2e43/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "공격적",
+    "모던"
+   ],
+   "id": "mxylv4jwun0h",
+   "no": 132,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:13"
   }
  },
  "boards": [
@@ -3680,7 +3728,9 @@
     "mxwyp1dttkj4",
     "mxwypuglvewv",
     "mxwz5esdguv3",
-    "mxwz5vyfj1pu"
+    "mxwz5vyfj1pu",
+    "mxylug10hcd7",
+    "mxylv4jwun0h"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
