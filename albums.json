@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 135,
+ "seq": 140,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3698,6 +3698,185 @@
    "no": 135,
    "added": "2026-12-22",
    "addedAt": "2026-12-22 20:21"
+  },
+  "mxym7njyxrw7": {
+   "artist": "Beach House",
+   "title": "Depression Cherry",
+   "year": "2015",
+   "tags": [
+    "Alternative",
+    "dream-pop",
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/34cd5be5dbedbf061566eb976614c25d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 3,
+     "title": "Space Song",
+     "yt": "https://music.youtube.com/watch?v=RBtlPT23PTM"
+    },
+    {
+     "n": 6,
+     "title": "PPP",
+     "yt": "https://music.youtube.com/watch?v=NFhJRTdmviA"
+    },
+    {
+     "n": 7,
+     "title": "Wildflower",
+     "yt": "https://music.youtube.com/watch?v=ijnrCaEHHK0"
+    }
+   ],
+   "id": "mxym7njyxrw7",
+   "no": 136,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:23"
+  },
+  "mxyma3u5hg7r": {
+   "artist": "Beach House",
+   "title": "Bloom",
+   "year": "2012",
+   "tags": [
+    "Alternative",
+    "dream-pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00343d3c01974b351e837bdeadd67945/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Myth",
+     "yt": "https://music.youtube.com/watch?v=Bv7IcjmxjGo"
+    },
+    {
+     "n": 2,
+     "title": "Wild",
+     "yt": "https://music.youtube.com/watch?v=-Ac9b2ZPW1Y"
+    },
+    {
+     "n": 3,
+     "title": "Lazuli",
+     "yt": "https://music.youtube.com/watch?v=BfzFVbkutFE"
+    }
+   ],
+   "id": "mxyma3u5hg7r",
+   "no": 137,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:25"
+  },
+  "mxymfrokaz0y": {
+   "artist": "Lamp",
+   "title": "ランプ幻想",
+   "year": "2008",
+   "tags": [
+    "J-Pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/25/19/08/mzi.ncyyqxsr.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "설렘",
+    "몽환",
+    "나른",
+    "풍성"
+   ],
+   "id": "mxymfrokaz0y",
+   "no": 138,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:29"
+  },
+  "mxymgcuk9hjd": {
+   "artist": "Lamp",
+   "title": "ゆめ",
+   "year": "2014",
+   "tags": [
+    "J-Pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9f/6c/a9/9f6ca964-59c0-a6db-23e3-f53ddf7a78f5/UVCA-3019_LAMP.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "설렘",
+    "몽환",
+    "나른",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "A Toshi No Aki",
+     "yt": "https://music.youtube.com/watch?v=FGryJ9YTQzE"
+    },
+    {
+     "n": 3,
+     "title": "Tameiki No Yukue",
+     "yt": "https://music.youtube.com/watch?v=XDI-G7Y5Cm8"
+    }
+   ],
+   "id": "mxymgcuk9hjd",
+   "no": 139,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:29"
+  },
+  "mxymgx1vca6t": {
+   "artist": "Lamp",
+   "title": "For Lovers",
+   "year": "2004",
+   "tags": [
+    "Asian Music"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1f1e8acf2420b6d04240281b41185213/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "나른",
+    "쓸쓸",
+    "차가운",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "For Lovers",
+     "yt": "https://music.youtube.com/watch?v=yUcIaHh4HEA"
+    },
+    {
+     "n": 3,
+     "title": "Last Train At 25 O'clock",
+     "yt": "https://music.youtube.com/watch?v=yDOx_Duc498"
+    },
+    {
+     "n": 4,
+     "title": "Out On Sunny Sunday",
+     "yt": "https://music.youtube.com/watch?v=VFjHn-7AwQM"
+    },
+    {
+     "n": 5,
+     "title": "Tomorrow Comes I Will",
+     "yt": "https://music.youtube.com/watch?v=pY2s5Lf8JA0"
+    },
+    {
+     "n": 6,
+     "title": "Rainy Tapestry",
+     "yt": "https://music.youtube.com/watch?v=pH604lx5ZkY"
+    }
+   ],
+   "id": "mxymgx1vca6t",
+   "no": 140,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:30"
   }
  },
  "boards": [
@@ -3722,7 +3901,8 @@
     "mxuk3nogs19j",
     "mxumcui1en6m",
     "mxwuu94spwkd",
-    "mxwvgglvldsc"
+    "mxwvgglvldsc",
+    "mxyma3u5hg7r"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
