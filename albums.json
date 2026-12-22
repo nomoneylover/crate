@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 132,
+ "seq": 135,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3636,6 +3636,68 @@
    "no": 132,
    "added": "2026-12-22",
    "addedAt": "2026-12-22 20:13"
+  },
+  "mxym2skgefu8": {
+   "artist": "aespa",
+   "title": "Whiplash - The 5th Mini Album",
+   "year": "2024",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "electronic"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b62a48fd60d20e78af31bc1677c16114/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "거친",
+    "모던",
+    "공격적"
+   ],
+   "id": "mxym2skgefu8",
+   "no": 133,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:19"
+  },
+  "mxym592z8stc": {
+   "artist": "aespa",
+   "title": "MY WORLD - The 3rd Mini Album",
+   "year": "2023",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "electronic"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d5739dad39085c1849c3c453135b0ac8/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxym592z8stc",
+   "no": 134,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:21"
+  },
+  "mxym5qne45rd": {
+   "artist": "aespa",
+   "title": "Next Level",
+   "year": "2021",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "electronic"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ba621bc50f7bfe671411a41979b7f89/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxym5qne45rd",
+   "no": 135,
+   "added": "2026-12-22",
+   "addedAt": "2026-12-22 20:21"
   }
  },
  "boards": [
@@ -3730,7 +3792,10 @@
     "mxwz5esdguv3",
     "mxwz5vyfj1pu",
     "mxylug10hcd7",
-    "mxylv4jwun0h"
+    "mxylv4jwun0h",
+    "mxym2skgefu8",
+    "mxym592z8stc",
+    "mxym5qne45rd"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
