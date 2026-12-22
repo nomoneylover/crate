@@ -1270,7 +1270,7 @@ span.glink.red{cursor:default;text-decoration:none}
             <label class="field"><span>커버 이미지 주소</span><input type="text" inputmode="url" id="af-cover" value="${esc(a.cover)}" placeholder="https://… (검색에서 고르면 자동으로 채워져요)"></label>
           </div></details>
       </div>
-      <div class="dlg-foot">${isNew ? '' : `<button type="button" class="btn danger left" id="af-del">앨범 삭제</button>`}<button type="button" class="btn ghost" data-close>취소</button><button type="submit" class="btn primary">${isNew ? '추가' : '적용'}</button></div>
+      <div class="dlg-foot">${isNew ? '' : `<button type="button" class="btn danger left" id="af-del">앨범 삭제</button>`}<button type="button" class="btn ghost" data-close>취소</button>${isNew ? `<button type="submit" class="btn" id="af-more" title="추가하고 검색창은 그대로 둬요">새로 추가</button>` : ''}<button type="submit" class="btn primary">${isNew ? '추가' : '적용'}</button></div>
     </form>`, { wide:true });
     const $ = s => d.querySelector(s);
     const pv = $('#af-pv');
@@ -1491,6 +1491,9 @@ span.glink.red{cursor:default;text-decoration:none}
 
     $('#af').addEventListener('submit', e => {
       e.preventDefault();
+      // '새로 추가': save this album, then reopen a fresh form with the same search still showing
+      const more = isNew && e.submitter && e.submitter.id === 'af-more';
+      const again = () => { if (more) albumForm(null, boardId, Object.assign({}, opts, { q: qIn.value.trim() })); };
       if (G.input.value.trim()) G.add(G.input.value);
       if (M.input.value.trim()) M.add(M.input.value);
       if (moods.length || a.moods) a.moods = moods.slice();
@@ -1501,7 +1504,7 @@ span.glink.red{cursor:default;text-decoration:none}
       if (dup) {
         if (!gTarget.albumIds.includes(dup.id)) gTarget.albumIds.push(dup.id);
         if (!dup.tags.some(t => norm(t) === norm(gTarget.name))) dup.tags.push(gTarget.name);
-        d.close(); mark(); toast(`‘${dup.title}’은 이미 크레이트에 있어서 그 앨범을 대표 앨범으로 연결했어요.`); return;
+        d.close(); mark(); toast(`‘${dup.title}’은 이미 크레이트에 있어서 그 앨범을 대표 앨범으로 연결했어요.`); again(); return;
       }
       if (picks.some(p => p.finding)) { tlst.textContent = '곡 링크를 찾는 중이에요. 잠깐 뒤에 다시 눌러주세요.'; return; }
       if (picks.length || a.tracks) a.tracks = picks.map(p => ({ n: p.n || null, title: p.title, yt: p.yt || '' })).sort((x, y) => (x.n || 999) - (y.n || 999));
@@ -1523,7 +1526,9 @@ span.glink.red{cursor:default;text-decoration:none}
       if (!changed) return;
       mark();
       toast(isNew ? `‘${title}’ 추가했어요. 다 넣고 나서 저장하기를 눌러주세요.` : '수정했어요.');
+      again();
     });
+    if (opts.q) { qIn.value = opts.q; run(); }
     setTimeout(() => (isNew ? qIn : $('#af-title')).focus(), 30);
   }
 
@@ -1865,6 +1870,14 @@ span.glink.red{cursor:default;text-decoration:none}
   }
 
   // ---------- events ----------
+  // ⌘K / Ctrl+K: open '앨범 추가' (edit mode, no dialog already open). ⌘F stays the browser's find.
+  document.addEventListener('keydown', e => {
+    if (!(e.metaKey || e.ctrlKey) || e.altKey || e.shiftKey || (e.key || '').toLowerCase() !== 'k') return;
+    if (!editing() || document.querySelector('dialog[open]')) return;
+    e.preventDefault();
+    const r = route();
+    albumForm(null, r.v === 'board' ? r.b.id : undefined);
+  });
   app.addEventListener('click', e => {
     const t = e.target.closest('[data-act]'); if (!t) return;
     const act = t.dataset.act, id = t.dataset.id, r = route();
