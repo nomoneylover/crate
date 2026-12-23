@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 144,
+ "seq": 145,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3964,6 +3964,25 @@
    "no": 144,
    "added": "2026-12-23",
    "addedAt": "2026-12-23 14:50"
+  },
+  "mxzqnhs3z015": {
+   "artist": "Black Marble",
+   "title": "It's Immaterial",
+   "year": "2016",
+   "tags": [
+    "Alternative",
+    "band",
+    "experimental"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2175da01dc844e86a80cc3d05eda031a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxzqnhs3z015",
+   "no": 145,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:15"
   }
  },
  "boards": [
@@ -3989,7 +4008,8 @@
     "mxumcui1en6m",
     "mxwuu94spwkd",
     "mxwvgglvldsc",
-    "mxyma3u5hg7r"
+    "mxyma3u5hg7r",
+    "mxzqnhs3z015"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
