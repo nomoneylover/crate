@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 140,
+ "seq": 144,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3877,6 +3877,91 @@
    "no": 140,
    "added": "2026-12-22",
    "addedAt": "2026-12-22 20:30"
+  },
+  "mxzpqy3pbu14": {
+   "artist": "LE SSERAFIM",
+   "title": "UNFORGIVEN",
+   "year": "2023",
+   "tags": [
+    "K-Pop",
+    "hip-hop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/13/c3/2713c389-4f01-b5e7-59f5-3204b37cb594/196922444470_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "공격적"
+   ],
+   "id": "mxzpqy3pbu14",
+   "no": 141,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 14:49"
+  },
+  "mxzpr3k0xyeo": {
+   "artist": "LE SSERAFIM",
+   "title": "ANTIFRAGILE",
+   "year": "2022",
+   "tags": [
+    "K-Pop"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/79/da/c879dadf-db1e-95a5-caf5-b18c7c81d2b6/192641874413_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxzpr3k0xyeo",
+   "no": 142,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 14:49"
+  },
+  "mxzprhagbau6": {
+   "artist": "LE SSERAFIM",
+   "title": "HOT",
+   "year": "2025",
+   "tags": [
+    "K-Pop"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/5d/2c/cb5d2c9e-74e1-a562-6c40-04479aa0afdf/198704375187_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "mxzprhagbau6",
+   "no": 143,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 14:50"
+  },
+  "mxzps11yy4gm": {
+   "artist": "LE SSERAFIM",
+   "title": "CRAZY",
+   "year": "2024",
+   "tags": [
+    "K-Pop",
+    "house"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/95/ed/3895ed80-ba5b-7846-ce5b-b49805a818ef/198704101359_Cover.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Chasing Lightning",
+     "yt": "https://music.youtube.com/watch?v=_o1SS-iquCU"
+    },
+    {
+     "n": 2,
+     "title": "CRAZY",
+     "yt": "https://music.youtube.com/watch?v=n6B5gQXlB-0"
+    }
+   ],
+   "id": "mxzps11yy4gm",
+   "no": 144,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 14:50"
   }
  },
  "boards": [
@@ -3975,7 +4060,10 @@
     "mxylv4jwun0h",
     "mxym2skgefu8",
     "mxym592z8stc",
-    "mxym5qne45rd"
+    "mxym5qne45rd",
+    "mxzpqy3pbu14",
+    "mxzprhagbau6",
+    "mxzps11yy4gm"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
