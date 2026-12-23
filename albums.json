@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 145,
+ "seq": 153,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -3990,6 +3990,258 @@
     "나른"
    ],
    "updated": "2026-12-23 15:22"
+  },
+  "mxzrh7v035zx": {
+   "artist": "Keyshia Cole",
+   "title": "The Way It Is",
+   "year": "2005",
+   "tags": [
+    "R&B"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/161e3a1edf6c5d7825599b70ce323320/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 6,
+     "title": "Love",
+     "yt": "https://music.youtube.com/watch?v=6_Iqk3t6lT0"
+    }
+   ],
+   "id": "mxzrh7v035zx",
+   "no": 146,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:38"
+  },
+  "mxzrj7v5s464": {
+   "artist": "Kanye West",
+   "title": "ye",
+   "year": "2018",
+   "tags": [
+    "Rap/Hip Hop",
+    "Alternative"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/71d34b7f041d43ea821a9afaeab73666/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "I Thought About Killing You",
+     "yt": "https://music.youtube.com/watch?v=no1YszVVybo"
+    },
+    {
+     "n": 2,
+     "title": "Yikes",
+     "yt": "https://music.youtube.com/watch?v=kPPyUO6m3-4"
+    },
+    {
+     "n": 3,
+     "title": "All Mine",
+     "yt": "https://music.youtube.com/watch?v=m4XKHLW8ktk"
+    },
+    {
+     "n": 4,
+     "title": "Wouldn't Leave",
+     "yt": "https://music.youtube.com/watch?v=nMkXJohQiuQ"
+    },
+    {
+     "n": 5,
+     "title": "No Mistakes",
+     "yt": "https://music.youtube.com/watch?v=4I8gDpuvZt4"
+    },
+    {
+     "n": 6,
+     "title": "Ghost Town",
+     "yt": "https://music.youtube.com/watch?v=qAsHVwl-MU4"
+    }
+   ],
+   "id": "mxzrj7v5s464",
+   "no": 147,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:39"
+  },
+  "mxzrjudch9wk": {
+   "artist": "Kanye West",
+   "title": "The College Dropout",
+   "year": "2004",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/15/05/09/15050911-a2f1-9ebc-0d16-6e8faad1cf80/00602567924326.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "설렘",
+    "깔끔"
+   ],
+   "id": "mxzrjudch9wk",
+   "no": 148,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:40"
+  },
+  "mxzrnl4dpzbl": {
+   "artist": "Kanye West",
+   "title": "Yeezus",
+   "year": "2013",
+   "tags": [
+    "Rap/Hip Hop"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a56530f7906bd9786fa47bd0be421b3/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "거친",
+    "공격적"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "Black Skinhead",
+     "yt": "https://music.youtube.com/watch?v=R4xrLKb6oFI"
+    }
+   ],
+   "id": "mxzrnl4dpzbl",
+   "no": 149,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:43"
+  },
+  "mxzro4m5yxr9": {
+   "artist": "Kanye West",
+   "title": "JESUS IS KING",
+   "year": "2019",
+   "tags": [
+    "Hip-Hop/Rap",
+    "gospel"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/21/fd/d3/21fdd3d4-0c00-53ef-3903-d0569c49a812/19UMGIM89397.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "풍성",
+    "몽환"
+   ],
+   "id": "mxzro4m5yxr9",
+   "no": 150,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:43"
+  },
+  "mxzroqp38z19": {
+   "artist": "Kanye West",
+   "title": "The Life of Pablo",
+   "year": "2016",
+   "tags": [
+    "Hip-Hop/Rap",
+    "gospel"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/fd/e0/ecfde04e-6db2-e55e-41fe-83c87a52b16e/00602547908339.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ultralight Beam",
+     "yt": "https://music.youtube.com/watch?v=6oHdAA3AqnE"
+    },
+    {
+     "n": 2,
+     "title": "Father Stretch My Hands, Pt. 1",
+     "yt": "https://music.youtube.com/watch?v=wuO4_P_8p-Q"
+    },
+    {
+     "n": 4,
+     "title": "Famous",
+     "yt": "https://music.youtube.com/watch?v=iRyKLQWY9CA"
+    },
+    {
+     "n": 10,
+     "title": "Waves",
+     "yt": "https://music.youtube.com/watch?v=ML8Yq1Rd6I0"
+    },
+    {
+     "n": 13,
+     "title": "Wolves",
+     "yt": "https://music.youtube.com/watch?v=OZHjWc0Ssvk"
+    },
+    {
+     "n": 17,
+     "title": "No More Parties in LA",
+     "yt": "https://music.youtube.com/watch?v=NnMuFqsmYSE"
+    }
+   ],
+   "id": "mxzroqp38z19",
+   "no": 151,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:44"
+  },
+  "mxzrp9ayrvlb": {
+   "artist": "Kanye West",
+   "title": "Donda (Deluxe)",
+   "year": "2021",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cf/a7/f9/cfa7f9be-2d62-89a4-19bf-26276ab39f16/21UMGIM64738.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "공격적"
+   ],
+   "tracks": [
+    {
+     "n": 5,
+     "title": "Off The Grid",
+     "yt": "https://music.youtube.com/watch?v=EbDMNjT-QpI"
+    },
+    {
+     "n": 7,
+     "title": "Praise God",
+     "yt": "https://music.youtube.com/watch?v=9sJZOGxRxwM"
+    }
+   ],
+   "id": "mxzrp9ayrvlb",
+   "no": 152,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:44"
+  },
+  "mxzrpmiw8jdm": {
+   "artist": "Kanye West",
+   "title": "My Beautiful Dark Twisted Fantasy (Deluxe Edition)",
+   "year": "2010",
+   "tags": [
+    "Hip-Hop/Rap"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/37/da/7c/37da7cc5-2b6f-9bb8-30ba-8a8c3be3e16a/00602527584973.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 9,
+     "title": "Runaway (feat. Pusha T)",
+     "yt": "https://music.youtube.com/watch?v=cv1naUa3_3g"
+    }
+   ],
+   "id": "mxzrpmiw8jdm",
+   "no": 153,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 15:44"
   }
  },
  "boards": [
