@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 153,
+ "seq": 155,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4242,6 +4242,92 @@
    "no": 153,
    "added": "2026-12-23",
    "addedAt": "2026-12-23 15:44"
+  },
+  "mxztrpatt76x": {
+   "artist": "수민(SUMIN)",
+   "title": "MINISERIES",
+   "year": "2021",
+   "tags": [
+    "Asian Music",
+    "R&B",
+    "Pop"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3eaa78a110173ee095b4a29eb0ca9686/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "나른",
+    "모던",
+    "깔끔"
+   ],
+   "id": "mxztrpatt76x",
+   "no": 154,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 16:42"
+  },
+  "mxztsg28meua": {
+   "artist": "SUMIN & Slom",
+   "title": "MINISERIES 2",
+   "year": "2024",
+   "tags": [
+    "R&B/Soul",
+    "Pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/4d/82/f34d8203-668c-575c-ed52-2be841008663/191953377520.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "여름",
+    "드라이브",
+    "선명",
+    "모던",
+    "깔끔"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "JUST A BREAKUP",
+     "yt": "https://music.youtube.com/watch?v=fpI04WFIda8"
+    },
+    {
+     "n": 2,
+     "title": "WHY, WHY, WHY",
+     "yt": "https://music.youtube.com/watch?v=Qo2VFR6DAhY"
+    },
+    {
+     "n": 3,
+     "title": "SORRY",
+     "yt": "https://music.youtube.com/watch?v=mxkdYb5Nsw4"
+    },
+    {
+     "n": 4,
+     "title": "TIC TOC TIC TOC",
+     "yt": "https://music.youtube.com/watch?v=RuRGmSpSUpI"
+    },
+    {
+     "n": 5,
+     "title": "GOODBYE",
+     "yt": "https://music.youtube.com/watch?v=LoCcF6wELJU"
+    },
+    {
+     "n": 6,
+     "title": "ENDLESS NIGHT",
+     "yt": "https://music.youtube.com/watch?v=fCXpMJAcbNQ"
+    },
+    {
+     "n": 7,
+     "title": "NONE OF YOUR BUSINESS",
+     "yt": "https://music.youtube.com/watch?v=l57a1vUVW0Q"
+    }
+   ],
+   "id": "mxztsg28meua",
+   "no": 155,
+   "added": "2026-12-23",
+   "addedAt": "2026-12-23 16:42"
   }
  },
  "boards": [
