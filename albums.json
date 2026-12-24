@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 156,
+ "seq": 157,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4373,6 +4373,36 @@
    ],
    "id": "my10iugof05a",
    "no": 156,
+   "added": "2026-12-24",
+   "addedAt": "2026-12-24 12:39"
+  },
+  "my10jr6ma8wy": {
+   "artist": "ISOxo",
+   "title": "kidsgonemad!",
+   "year": "2023",
+   "tags": [
+    "Electro",
+    "electronic"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6cb32d4a939f86f111295bd48d1a4a3a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 1,
+     "title": "kidsgonemad!",
+     "yt": ""
+    },
+    {
+     "n": 2,
+     "title": "dontstopme!",
+     "yt": ""
+    }
+   ],
+   "id": "my10jr6ma8wy",
+   "no": 157,
    "added": "2026-12-24",
    "addedAt": "2026-12-24 12:39"
   }
