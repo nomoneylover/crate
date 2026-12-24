@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 155,
+ "seq": 156,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4328,6 +4328,53 @@
    "no": 155,
    "added": "2026-12-23",
    "addedAt": "2026-12-23 16:42"
+  },
+  "my10iugof05a": {
+   "artist": "John Mayer",
+   "title": "Where the Light Is: John Mayer Live In Los Angeles",
+   "year": "2008",
+   "tags": [
+    "Pop",
+    "band",
+    "rock",
+    "Blues"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4132ff1b91411b1efbf4b67d441032f9/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 2,
+     "title": "Slow Dancing in a Burning Room (Live at the Nokia Theatre, Los Angeles, CA - December 2007)",
+     "yt": ""
+    },
+    {
+     "n": 7,
+     "title": "I Don't Trust Myself (With Loving You) (Live at the Nokia Theatre, Los Angeles, CA - December 2007)",
+     "yt": ""
+    },
+    {
+     "n": 8,
+     "title": "Belief (Live at the Nokia Theatre, Los Angeles, CA - December 2007)",
+     "yt": ""
+    },
+    {
+     "n": 12,
+     "title": "Vultures (Live at the Nokia Theatre, Los Angeles, CA - December 2007)",
+     "yt": ""
+    },
+    {
+     "n": 13,
+     "title": "Bold as Love (Live at the Nokia Theatre, Los Angeles, CA - December 2007)",
+     "yt": ""
+    }
+   ],
+   "id": "my10iugof05a",
+   "no": 156,
+   "added": "2026-12-24",
+   "addedAt": "2026-12-24 12:39"
   }
  },
  "boards": [
