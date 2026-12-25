@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 157,
+ "seq": 158,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4405,6 +4405,28 @@
    "no": 157,
    "added": "2026-12-24",
    "addedAt": "2026-12-24 12:39"
+  },
+  "my2pthh0q5tx": {
+   "artist": "Mazzy Star",
+   "title": "Still EP",
+   "year": "2018",
+   "tags": [
+    "Alternative"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/de1c3281968e794dbcd6ec1b2fdda290/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "쓸쓸",
+    "나른",
+    "겨울"
+   ],
+   "id": "my2pthh0q5tx",
+   "no": 158,
+   "added": "2026-12-25",
+   "addedAt": "2026-12-25 17:15"
   }
  },
  "boards": [
@@ -4431,7 +4453,8 @@
     "mxwuu94spwkd",
     "mxwvgglvldsc",
     "mxyma3u5hg7r",
-    "mxzqnhs3z015"
+    "mxzqnhs3z015",
+    "my2pthh0q5tx"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
