@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 158,
+ "seq": 159,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4427,6 +4427,30 @@
    "no": 158,
    "added": "2026-12-25",
    "addedAt": "2026-12-25 17:15"
+  },
+  "my2vy8s2r9th": {
+   "artist": "Mazzy Star",
+   "title": "She Hangs Brightly",
+   "year": "1991",
+   "tags": [
+    "Rock",
+    "Alternative",
+    "band"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/521ac36d93b85c30c7b297a8039e12ab/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "쓸쓸",
+    "나른",
+    "겨울"
+   ],
+   "id": "my2vy8s2r9th",
+   "no": 159,
+   "added": "2026-12-25",
+   "addedAt": "2026-12-25 20:06"
   }
  },
  "boards": [
@@ -4454,7 +4478,8 @@
     "mxwvgglvldsc",
     "mxyma3u5hg7r",
     "mxzqnhs3z015",
-    "my2pthh0q5tx"
+    "my2pthh0q5tx",
+    "my2vy8s2r9th"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
