@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 159,
+ "seq": 162,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4451,6 +4451,70 @@
    "no": 159,
    "added": "2026-12-25",
    "addedAt": "2026-12-25 20:06"
+  },
+  "my371blmegfi": {
+   "artist": "Red Velvet",
+   "title": "‘The ReVe Festival’ Finale",
+   "year": "2019",
+   "tags": [
+    "Asian Music",
+    "K-Pop",
+    "Pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/029b5afe1180dfbe53c284154634c50a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my371blmegfi",
+   "no": 160,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:17"
+  },
+  "my371p6ztutd": {
+   "artist": "Red Velvet",
+   "title": "The Perfect Red Velvet - The 2nd Album Repackage",
+   "year": "2018",
+   "tags": [
+    "Asian Music",
+    "Pop",
+    "K-Pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccbd6b1ce7a44d4f15af601be6009295/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "모던",
+    "거친"
+   ],
+   "id": "my371p6ztutd",
+   "no": 161,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:17"
+  },
+  "my3723coe1os": {
+   "artist": "Red Velvet",
+   "title": "Chill Kill - The 3rd Album",
+   "year": "2023",
+   "tags": [
+    "Asian Music",
+    "K-Pop"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08455a817e9785c15ba42ed58042e177/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "풍성"
+   ],
+   "id": "my3723coe1os",
+   "no": 162,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:17"
   }
  },
  "boards": [
@@ -4555,7 +4619,10 @@
     "mxym5qne45rd",
     "mxzpqy3pbu14",
     "mxzprhagbau6",
-    "mxzps11yy4gm"
+    "mxzps11yy4gm",
+    "my371blmegfi",
+    "my371p6ztutd",
+    "my3723coe1os"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
