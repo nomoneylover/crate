@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 162,
+ "seq": 163,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4515,6 +4515,27 @@
    "no": 162,
    "added": "2026-12-26",
    "addedAt": "2026-12-26 01:17"
+  },
+  "my379vbpcmfs": {
+   "artist": "The Sundays",
+   "title": "Reading, Writing And Arithmetic",
+   "year": "1990",
+   "tags": [
+    "band"
+   ],
+   "rating": 0,
+   "comment": "압도적인 목소리. 내가 꿈꾸는 목소리의 정점같다. 때 타지 않은 아이같은 여자보컬.",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/92/a6/1e92a616-58a6-f2ff-4add-f5eab8c7f04f/23UMGIM61402.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my379vbpcmfs",
+   "no": 163,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:23",
+   "moods": [
+    "몽환"
+   ],
+   "updated": "2026-12-26 01:31"
   }
  },
  "boards": [
@@ -4543,7 +4564,8 @@
     "mxyma3u5hg7r",
     "mxzqnhs3z015",
     "my2pthh0q5tx",
-    "my2vy8s2r9th"
+    "my2vy8s2r9th",
+    "my379vbpcmfs"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
