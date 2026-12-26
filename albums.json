@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 164,
+ "seq": 165,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4556,6 +4556,23 @@
    "added": "2026-12-26",
    "addedAt": "2026-12-26 01:54",
    "updated": "2026-12-26 19:24"
+  },
+  "my4am6gu9x4g": {
+   "artist": "Lee Sora",
+   "title": "영화에서처럼",
+   "year": "1996",
+   "tags": [
+    "K-Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/27/4d/a2274d5a-29d4-7df0-e639-4569868cf5c5/cover_KM0021212_1.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my4am6gu9x4g",
+   "no": 165,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 19:45"
   }
  },
  "boards": [
