@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 167,
+ "seq": 171,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4623,6 +4623,197 @@
    "added": "2026-12-26",
    "addedAt": "2026-12-26 20:05",
    "updated": "2026-12-26 20:22"
+  },
+  "my4c4akelcfv": {
+   "artist": "THORNAPPLE",
+   "title": "I Often Stammer and Forget the Way to Sleep (2013 Remaster)",
+   "year": "2013",
+   "tags": [
+    "Asian Music",
+    "rock",
+    "band"
+   ],
+   "rating": 4.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a8cff678b1cb377f0d8541b828ebaa62/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "나른",
+    "끈적",
+    "풍성",
+    "공격적"
+   ],
+   "tracks": [
+    {
+     "n": 3,
+     "title": "Red Peter",
+     "yt": "https://music.youtube.com/watch?v=T7QRvOBRH0s"
+    },
+    {
+     "n": 4,
+     "title": "Gills",
+     "yt": "https://music.youtube.com/watch?v=sIJHYWDrJeU"
+    },
+    {
+     "n": 8,
+     "title": "Plankton",
+     "yt": "https://music.youtube.com/watch?v=PPi9yFlywpE"
+    },
+    {
+     "n": 9,
+     "title": "Reason",
+     "yt": "https://music.youtube.com/watch?v=sjqY5nCZd3c"
+    },
+    {
+     "n": 10,
+     "title": "Cicadas Cry Even Though It Rains",
+     "yt": "https://music.youtube.com/watch?v=Wvi8fZP8vOI"
+    }
+   ],
+   "id": "my4c4akelcfv",
+   "no": 168,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 20:27"
+  },
+  "my4c4jjrzmfz": {
+   "artist": "THORNAPPLE",
+   "title": "Strange Weather",
+   "year": "2014",
+   "tags": [
+    "Asian Music",
+    "rock",
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d035cf601997dc8150263fd0e1020d8/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "tracks": [
+    {
+     "n": 2,
+     "title": "Blue Spring",
+     "yt": "https://music.youtube.com/watch?v=8i-B1ieI_kY"
+    },
+    {
+     "n": 4,
+     "title": "Idiot",
+     "yt": "https://music.youtube.com/watch?v=WhRs0aqgf8E"
+    },
+    {
+     "n": 5,
+     "title": "Night of the Living You",
+     "yt": "https://music.youtube.com/watch?v=S4-VImdZpME"
+    },
+    {
+     "n": 10,
+     "title": "Lion on the Shore",
+     "yt": "https://music.youtube.com/watch?v=n0TLYrEDka8"
+    }
+   ],
+   "id": "my4c4jjrzmfz",
+   "no": 169,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 20:27"
+  },
+  "my4c4zl2yn8y": {
+   "artist": "THORNAPPLE",
+   "title": "Capital Disease",
+   "year": "2016",
+   "tags": [
+    "Asian Music",
+    "band",
+    "rock"
+   ],
+   "rating": 4.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9261dfe2c690c99529e0c8192ce6a649/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "공격적",
+    "몽환",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "High Noon",
+     "yt": "https://music.youtube.com/watch?v=wTlomm71cOs"
+    },
+    {
+     "n": 2,
+     "title": "The Taste of Pomegranate",
+     "yt": "https://music.youtube.com/watch?v=WeK9t-BhwMk"
+    },
+    {
+     "n": 3,
+     "title": "A Difficult Moon",
+     "yt": "https://music.youtube.com/watch?v=_2u3Te30C_0"
+    },
+    {
+     "n": 4,
+     "title": "The Seasonal Rain Front",
+     "yt": "https://music.youtube.com/watch?v=r35W1A6VQZY"
+    },
+    {
+     "n": 5,
+     "title": "Seoul",
+     "yt": "https://music.youtube.com/watch?v=OiV2qU0b1FQ"
+    }
+   ],
+   "id": "my4c4zl2yn8y",
+   "no": 170,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 20:27"
+  },
+  "my4c5lfoexnm": {
+   "artist": "THORNAPPLE",
+   "title": "Enlightenment",
+   "year": "2019",
+   "tags": [
+    "Asian Music",
+    "rock",
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/09e1ef3e188bb0706d5d4d63ffa40154/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "풍성",
+    "거친"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "A Day of Mercury",
+     "yt": "https://music.youtube.com/watch?v=4Xx86CG4eF0"
+    },
+    {
+     "n": 3,
+     "title": "February",
+     "yt": "https://music.youtube.com/watch?v=z5L5qsVMBAw"
+    },
+    {
+     "n": 4,
+     "title": "Romanesque",
+     "yt": "https://music.youtube.com/watch?v=eV7n0w_Oybs"
+    },
+    {
+     "n": 10,
+     "title": "Black Star",
+     "yt": "https://music.youtube.com/watch?v=njDdeQvbA90"
+    }
+   ],
+   "id": "my4c5lfoexnm",
+   "no": 171,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 20:28"
   }
  },
  "boards": [
