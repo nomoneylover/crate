@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 163,
+ "seq": 164,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4452,85 +4452,110 @@
    "added": "2026-12-25",
    "addedAt": "2026-12-25 20:06"
   },
-  "my2ylebhpuv9": {
-   "artist": "C Jamm",
-   "title": "DOMO",
-   "year": "2026",
+  "my371blmegfi": {
+   "artist": "Red Velvet",
+   "title": "‘The ReVe Festival’ Finale",
+   "year": "2019",
    "tags": [
-    "Rap/Hip Hop"
+    "Asian Music",
+    "K-Pop",
+    "Pop"
    ],
-   "rating": 2,
-   "comment": "너무나 아쉬운 믹싱",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/cec4b745cb442bba7bb5d0fb98d09f78/1000x1000-000000-80-0-0.jpg",
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/029b5afe1180dfbe53c284154634c50a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my371blmegfi",
+   "no": 160,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:17"
+  },
+  "my371p6ztutd": {
+   "artist": "Red Velvet",
+   "title": "The Perfect Red Velvet - The 2nd Album Repackage",
+   "year": "2018",
+   "tags": [
+    "Asian Music",
+    "Pop",
+    "K-Pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccbd6b1ce7a44d4f15af601be6009295/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
    "moods": [
-    "거친",
-    "공격적"
+    "모던",
+    "거친"
    ],
-   "id": "my2ylebhpuv9",
-   "no": 160,
-   "added": "2026-12-25",
-   "addedAt": "2026-12-25 21:20"
-  },
-  "my2ylmbwmh6s": {
-   "artist": "C Jamm",
-   "title": "asdf",
-   "year": "2026",
-   "tags": [
-    "Rap/Hip Hop"
-   ],
-   "rating": 1.5,
-   "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/44cea45595d6eff926b6ed601d69c361/1000x1000-000000-80-0-0.jpg",
-   "ytm": "",
-   "yt": "",
-   "id": "my2ylmbwmh6s",
+   "id": "my371p6ztutd",
    "no": 161,
-   "added": "2026-12-25",
-   "addedAt": "2026-12-25 21:20"
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:17"
   },
-  "my2ylytoqt2q": {
-   "artist": "C Jamm",
-   "title": "LAYERED",
-   "year": "2025",
+  "my3723coe1os": {
+   "artist": "Red Velvet",
+   "title": "Chill Kill - The 3rd Album",
+   "year": "2023",
    "tags": [
     "Asian Music",
-    "Rap/Hip Hop"
+    "K-Pop"
    ],
-   "rating": 3.5,
+   "rating": 2.5,
    "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/917b48390e3e91ba4f99fed0e746b98b/1000x1000-000000-80-0-0.jpg",
-   "ytm": "",
-   "yt": "",
-   "id": "my2ylytoqt2q",
-   "no": 162,
-   "added": "2026-12-25",
-   "addedAt": "2026-12-25 21:21"
-  },
-  "my3sg63601y8": {
-   "artist": "Uchu Nekoko",
-   "title": "Kimi No Youni Ikiretara Demo Tracks",
-   "year": "2025",
-   "tags": [
-    "Asian Music",
-    "Alternative",
-    "shoegaze"
-   ],
-   "rating": 3.5,
-   "comment": "",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/624fbe5c00bd17442777bb2ccb2c38dc/1000x1000-000000-80-0-0.jpg",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08455a817e9785c15ba42ed58042e177/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
    "moods": [
     "몽환",
-    "풍성",
-    "나른"
+    "풍성"
    ],
-   "id": "my3sg63601y8",
+   "id": "my3723coe1os",
+   "no": 162,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:17"
+  },
+  "my379vbpcmfs": {
+   "artist": "The Sundays",
+   "title": "Reading, Writing And Arithmetic",
+   "year": "1990",
+   "tags": [
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "압도적인 목소리. 내가 꿈꾸는 목소리의 정점같다. 때 타지 않은 아이같은 여자보컬.",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1e/92/a6/1e92a616-58a6-f2ff-4add-f5eab8c7f04f/23UMGIM61402.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my379vbpcmfs",
    "no": 163,
    "added": "2026-12-26",
-   "addedAt": "2026-12-26 11:16"
+   "addedAt": "2026-12-26 01:23",
+   "moods": [
+    "몽환",
+    "나른"
+   ],
+   "updated": "2026-12-26 01:54"
+  },
+  "my38dnk5ld87": {
+   "artist": "The Sundays",
+   "title": "Summertime",
+   "year": "1997",
+   "tags": [
+    "Rock",
+    "band"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/d3/cf/19d3cf44-9e29-6088-1acf-40ee28f27424/24UM1IM09396.rgb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my38dnk5ld87",
+   "no": 164,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 01:54",
+   "updated": "2026-12-26 19:24"
   }
  },
  "boards": [
@@ -4560,7 +4585,8 @@
     "mxzqnhs3z015",
     "my2pthh0q5tx",
     "my2vy8s2r9th",
-    "my3sg63601y8"
+    "my379vbpcmfs",
+    "my38dnk5ld87"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
@@ -4636,7 +4662,10 @@
     "mxym5qne45rd",
     "mxzpqy3pbu14",
     "mxzprhagbau6",
-    "mxzps11yy4gm"
+    "mxzps11yy4gm",
+    "my371blmegfi",
+    "my371p6ztutd",
+    "my3723coe1os"
    ],
    "created": "2026-11-27",
    "name": "K-pop",
