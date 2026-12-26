@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 177,
+ "seq": 178,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4972,6 +4972,36 @@
    "added": "2026-12-27",
    "addedAt": "2026-12-27 00:52",
    "updated": "2026-12-27 00:53"
+  },
+  "my4lwdswvjf6": {
+   "artist": "Cymbals",
+   "title": "Highway Star, Speed Star",
+   "year": "2000",
+   "tags": [
+    "Asian Music",
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffdab5befa9491c780be54531498950e/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "청량",
+    "설렘"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Highway Star, Speed Star",
+     "yt": "https://music.youtube.com/watch?v=kUNLPRdo490"
+    }
+   ],
+   "id": "my4lwdswvjf6",
+   "no": 178,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 01:00",
+   "updated": "2026-12-27 01:06"
   }
  },
  "boards": [
