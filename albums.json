@@ -4613,8 +4613,8 @@
     "포크트로니카",
     "인디트로니카"
    ],
-   "rating": 3.5,
-   "comment": "쇠사슬은 뱅어.",
+   "rating": 4,
+   "comment": "묘한 분위기의 트랙들이 연이어. 인디트로니카, 포크트로니카의 정수인 거 같음",
    "cover": "https://cdn-images.dzcdn.net/images/cover/52fe075f2ba72b81615bb03c192370b5/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
    "yt": "",
@@ -4622,7 +4622,12 @@
    "no": 167,
    "added": "2026-12-26",
    "addedAt": "2026-12-26 20:05",
-   "updated": "2026-12-26 20:22"
+   "updated": "2026-12-26 20:43",
+   "moods": [
+    "쓸쓸",
+    "몽환",
+    "풍성"
+   ]
   },
   "my4c4akelcfv": {
    "artist": "THORNAPPLE",
@@ -4871,7 +4876,8 @@
     "my379vbpcmfs",
     "my38dnk5ld87",
     "my4am6gu9x4g",
-    "my4arxpy0zsn"
+    "my4arxpy0zsn",
+    "my4bbyuzalrc"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
