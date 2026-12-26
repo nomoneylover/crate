@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 173,
+ "seq": 177,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4851,9 +4851,11 @@
    "year": "2004",
    "tags": [
     "Electronica",
-    "시부야계"
+    "시부야계",
+    "house",
+    "Jazz"
    ],
-   "rating": 0,
+   "rating": 3,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/14/ea/ca/14eaca15-4171-627d-65ab-dcefc74da68a/5021732017383.jpg/600x600bb.jpg",
    "ytm": "",
@@ -4861,7 +4863,115 @@
    "id": "my4he2h41748",
    "no": 173,
    "added": "2026-12-26",
-   "addedAt": "2026-12-26 22:54"
+   "addedAt": "2026-12-26 22:54",
+   "updated": "2026-12-26 23:16",
+   "moods": [
+    "모던",
+    "몽환"
+   ]
+  },
+  "my4ieobxwc6z": {
+   "artist": "Pitcher56",
+   "title": "Her Abiding Memory (2026 Revised Edition)",
+   "year": "2026",
+   "tags": [
+    "Pop",
+    "시부야계"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d85203c5276372a52e3529267e1702a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my4ieobxwc6z",
+   "no": 174,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 23:23",
+   "moods": [
+    "풍성",
+    "설렘",
+    "몽환"
+   ],
+   "updated": "2026-12-27 00:05"
+  },
+  "my4kpi230d4k": {
+   "artist": "Pitcher56",
+   "title": "Pitcher56 1st Album",
+   "year": "2022",
+   "tags": [
+    "Pop"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25131518ec1f707f4d23a2a4c5a4dd0e/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "거친",
+    "풍성"
+   ],
+   "id": "my4kpi230d4k",
+   "no": 175,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 00:27"
+  },
+  "my4kq7mgzlk4": {
+   "artist": "Kahimi Karie",
+   "title": "My First Karie",
+   "year": "1995",
+   "tags": [
+    "Pop",
+    "시부야계",
+    "frenchpop"
+   ],
+   "rating": 1.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2ba8d0ef3b46e0bbb888769bb958f79/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my4kq7mgzlk4",
+   "no": 176,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 00:28",
+   "updated": "2026-12-27 00:42",
+   "moods": [
+    "몽환",
+    "설렘",
+    "따뜻",
+    "풍성"
+   ]
+  },
+  "my4lm5195l4v": {
+   "artist": "Cymbals",
+   "title": "Higher than the Sun e.p.",
+   "year": "2001",
+   "tags": [
+    "Asian Music",
+    "시부야계"
+   ],
+   "rating": 3.5,
+   "comment": "미친 탑라인",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e1d0ed3a373abe08f84252ad57023e73/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "설렘",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "Higher than the Sun",
+     "yt": "https://music.youtube.com/watch?v=mx-RejNU10A"
+    }
+   ],
+   "id": "my4lm5195l4v",
+   "no": 177,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 00:52",
+   "updated": "2026-12-27 00:53"
   }
  },
  "boards": [
@@ -4895,7 +5005,10 @@
     "my38dnk5ld87",
     "my4am6gu9x4g",
     "my4arxpy0zsn",
-    "my4bbyuzalrc"
+    "my4bbyuzalrc",
+    "my4he2h41748",
+    "my4kpi230d4k",
+    "my4kq7mgzlk4"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
