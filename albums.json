@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 162,
+ "seq": 163,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4507,6 +4507,30 @@
    "no": 162,
    "added": "2026-12-25",
    "addedAt": "2026-12-25 21:21"
+  },
+  "my3sg63601y8": {
+   "artist": "Uchu Nekoko",
+   "title": "Kimi No Youni Ikiretara Demo Tracks",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "Alternative",
+    "shoegaze"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/624fbe5c00bd17442777bb2ccb2c38dc/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "풍성",
+    "나른"
+   ],
+   "id": "my3sg63601y8",
+   "no": 163,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 11:16"
   }
  },
  "boards": [
@@ -4535,7 +4559,8 @@
     "mxyma3u5hg7r",
     "mxzqnhs3z015",
     "my2pthh0q5tx",
-    "my2vy8s2r9th"
+    "my2vy8s2r9th",
+    "my3sg63601y8"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
