@@ -4562,9 +4562,12 @@
    "title": "영화에서처럼",
    "year": "1996",
    "tags": [
-    "K-Pop"
+    "K-Pop",
+    "ballad",
+    "bossanova",
+    "R&B"
    ],
-   "rating": 0,
+   "rating": 4,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/27/4d/a2274d5a-29d4-7df0-e639-4569868cf5c5/cover_KM0021212_1.jpg/600x600bb.jpg",
    "ytm": "",
@@ -4572,7 +4575,8 @@
    "id": "my4am6gu9x4g",
    "no": 165,
    "added": "2026-12-26",
-   "addedAt": "2026-12-26 19:45"
+   "addedAt": "2026-12-26 19:45",
+   "updated": "2026-12-26 19:48"
   }
  },
  "boards": [
@@ -4603,7 +4607,8 @@
     "my2pthh0q5tx",
     "my2vy8s2r9th",
     "my379vbpcmfs",
-    "my38dnk5ld87"
+    "my38dnk5ld87",
+    "my4am6gu9x4g"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
