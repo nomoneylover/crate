@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 166,
+ "seq": 167,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4582,8 +4582,12 @@
    "artist": "Yuragi",
    "title": "nightlife",
    "year": "2016",
-   "tags": [],
-   "rating": 0,
+   "tags": [
+    "rock",
+    "band",
+    "shoegaze"
+   ],
+   "rating": 2.5,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/7ff9a3fc0b5c9401d497edbd73c29878/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -4591,7 +4595,29 @@
    "id": "my4arxpy0zsn",
    "no": 166,
    "added": "2026-12-26",
-   "addedAt": "2026-12-26 19:49"
+   "addedAt": "2026-12-26 19:49",
+   "moods": [
+    "풍성",
+    "몽환"
+   ],
+   "updated": "2026-12-26 20:05"
+  },
+  "my4bbyuzalrc": {
+   "artist": "Mid-air Thief",
+   "title": "Crumbling",
+   "year": "2019",
+   "tags": [
+    "Asian Music"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/52fe075f2ba72b81615bb03c192370b5/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my4bbyuzalrc",
+   "no": 167,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 20:05"
   }
  },
  "boards": [
@@ -4623,7 +4649,8 @@
     "my2vy8s2r9th",
     "my379vbpcmfs",
     "my38dnk5ld87",
-    "my4am6gu9x4g"
+    "my4am6gu9x4g",
+    "my4arxpy0zsn"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
