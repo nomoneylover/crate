@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 171,
+ "seq": 172,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4814,6 +4814,31 @@
    "no": 171,
    "added": "2026-12-26",
    "addedAt": "2026-12-26 20:28"
+  },
+  "my4c71ycyzj0": {
+   "artist": "Anri",
+   "title": "Timely!!",
+   "year": "2011",
+   "tags": [
+    "Asian Music",
+    "citypop",
+    "japan"
+   ],
+   "rating": 4.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b86d778a2614f8b253d26e49abc14c09/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "설렘",
+    "선명",
+    "청량",
+    "드라이브"
+   ],
+   "id": "my4c71ycyzj0",
+   "no": 172,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 20:29"
   }
  },
  "boards": [
