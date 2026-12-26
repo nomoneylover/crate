@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 172,
+ "seq": 173,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4844,6 +4844,24 @@
    "no": 172,
    "added": "2026-12-26",
    "addedAt": "2026-12-26 20:29"
+  },
+  "my4he2h41748": {
+   "artist": "Humming Urban Stereo",
+   "title": "Short Cake",
+   "year": "2004",
+   "tags": [
+    "Electronica",
+    "시부야계"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/14/ea/ca/14eaca15-4171-627d-65ab-dcefc74da68a/5021732017383.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my4he2h41748",
+   "no": 173,
+   "added": "2026-12-26",
+   "addedAt": "2026-12-26 22:54"
   }
  },
  "boards": [
