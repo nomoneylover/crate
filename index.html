@@ -640,8 +640,49 @@ span.glink.red{cursor:default;text-decoration:none}
     return best ? 'https://music.youtube.com/watch?v=' + best.id.videoId : '';
   }
 
-  // Tracklist for an album: from the catalog it was picked from, else found by name on Deezer, else Last.fm.
-  async function loadTracklist(src, artist, title){
+  // Which catalog entry an album came from. Saved with the album as `src`, so its tracklist can be reloaded later.
+  const srcOf = r => r && r.dz ? { dz: r.dz } : r && r.itc ? { itc: r.itc } : null;
+  // Catalog covers carry an id in their address: the same id means the same release, however the name is spelled.
+  const coverKey = u => { const m = /\/cover\/([0-9a-f]{32})\//.exec(u || '') || /\/v4\/(?:[0-9a-f]{2}\/){3}([0-9a-f-]{36})\//.exec(u || ''); return m ? m[1] : ''; };
+  const bareTitle = t => String(t || '').replace(/\s*[(\[][^)\]]*[)\]]/g, '').replace(/ - (single|ep|the .*(album|ep|single).*)$/i, '').trim() || String(t || '');
+  // Finds the catalog entry of an album that has no saved `src`. Same cover wins, then same artist + title; never an unrelated album.
+  async function findSource(artist, title, cover){
+    const norm2 = x => norm(String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')); // Tinashé = Tinashe
+    const enc = encodeURIComponent, ck = coverKey(cover), na = norm2(artist), nt = norm2(title), nb = norm2(bareTitle(title));
+    const latin = x => !/[^\u0000-ɏ]/.test(x);
+    let loose = null, inside = null;
+    // byArtist: the results were already looked up by this artist, so a name in another script (혁오 / HYUKOH) is fine
+    const pick = (list, byArtist) => {
+      const same = ck && list.find(r => coverKey(r.cover) === ck);
+      if (same) return same;
+      const mine = list.filter(r => { const x = norm2(r.artist); return x && na && (x === na || (Math.min(x.length, na.length) >= 3 && (x.includes(na) || na.includes(x))) || (byArtist && latin(r.artist) !== latin(artist))); });
+      const exact = mine.find(r => norm2(r.title) === nt);
+      if (!exact && !loose) loose = mine.find(r => norm2(bareTitle(r.title)) === nb) || null;
+      if (!inside && nt.length >= 4) inside = mine.find(r => norm2(r.title).includes(nt)) || null; // Get Up → NewJeans 2nd EP 'Get Up'
+      return exact;
+    };
+    const q = enc(artist + ' ' + bareTitle(title));
+    const deezer = async () => {
+      const r = await dz('/search/album?q=' + q + '&limit=25').catch(() => null);
+      const hit = pick(((r && r.data) || []).map(x => fromDz(x)));
+      if (hit) return hit;
+      const ar = await dz('/search/artist?q=' + enc(artist) + '&limit=3').catch(() => null);
+      const lists = await Promise.all(((ar && ar.data) || []).map(x => artistAlbums('dz', x.id, x.name).catch(() => [])));
+      return pick(lists.flat()) || (lists[0] && pick(lists[0], true));
+    };
+    const apple = async () => {
+      for (const cc of ['KR', 'US', 'JP']) {
+        const r = await jsonp('https://itunes.apple.com/search?term=' + q + '&country=' + cc + '&limit=25&media=music&entity=album').catch(() => null);
+        const hit = pick(((r && r.results) || []).filter(x => x.collectionId).map(x => ({ title: x.collectionName || '', artist: x.artistName || '', cover: x.artworkUrl100 || '', itc: x.collectionId })), true);
+        if (hit) return hit;
+      }
+    };
+    for (const find of /mzstatic\.com/.test(cover || '') ? [apple, deezer] : [deezer, apple]) { const hit = await find(); if (hit) return hit; }
+    return loose || inside;
+  }
+  // Tracklist for an album: from its known catalog entry, else found by cover/name on Deezer and Apple, else Last.fm.
+  // Returns { list, src }: src is the catalog entry the list came from.
+  async function loadTracklist(src, artist, title, cover){
     const dzTracks = async id => { const r = await dz('/album/' + id + '/tracks?limit=100'); return ((r && r.data) || []).map((t, i) => ({ n: t.track_position || i + 1, title: t.title })); };
     const itTracks = async id => {
       for (const cc of ['KR', 'US', 'JP']) {
@@ -651,15 +692,15 @@ span.glink.red{cursor:default;text-decoration:none}
       }
       return [];
     };
-    if (src && src.dz) { const l = await dzTracks(src.dz).catch(() => []); if (l.length) return l; }
-    if (src && src.itc) { const l = await itTracks(src.itc); if (l.length) return l; }
-    const r = await dz('/search/album?q=' + encodeURIComponent('artist:"' + artist + '" album:"' + title + '"') + '&limit=5').catch(() => null);
-    const hits = (r && r.data) || [];
-    const hit = hits.find(x => norm(x.title) === norm(title)) || hits[0];
-    if (hit) { const l = await dzTracks(hit.id).catch(() => []); if (l.length) return l; }
+    const from = async x => !x ? [] : x.dz ? dzTracks(x.dz).catch(() => []) : x.itc ? itTracks(x.itc) : [];
+    let list = await from(src);
+    if (list.length) return { list, src: srcOf(src) };
+    const hit = await findSource(artist, title, cover);
+    list = await from(hit);
+    if (list.length) return { list, src: srcOf(hit) };
     const lr = await lf('method=album.getinfo&artist=' + encodeURIComponent(artist) + '&album=' + encodeURIComponent(title)).catch(() => null);
     const tr = lr && lr.album && lr.album.tracks && lr.album.tracks.track;
-    return (Array.isArray(tr) ? tr : tr ? [tr] : []).map((t, i) => ({ n: (t['@attr'] && +t['@attr'].rank) || i + 1, title: t.name }));
+    return { list: (Array.isArray(tr) ? tr : tr ? [tr] : []).map((t, i) => ({ n: (t['@attr'] && +t['@attr'].rank) || i + 1, title: t.name })), src: null };
   }
   const hue = str => { let h = 2166136261; for (const ch of str) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return (h >>> 0) % 360; };
   const tile = a => `<span class="tile" style="--h:${hue(query(a))}"><b>${esc(a.title)}</b><i>${esc(a.artist)}</i></span>`;
@@ -1370,12 +1411,15 @@ span.glink.red{cursor:default;text-decoration:none}
           if (b.classList.contains('on')) { if (!$('#af-year').value) $('#af-year').value = r.year; addGenre(r.genre); }
         }).catch(() => {});
       }
-      picked = r; tracklist = null; loadTl();
+      picked = Object.assign({}, r); tracklist = null; loadTl();
     });
 
     // picked tracks ('꽂힌 곡'): check from the tracklist; each pick looks up its exact YouTube Music link once
     const picks = (a.tracks || []).map(t => Object.assign({}, t));
-    let tracklist = null, picked = null;
+    // picked: the catalog entry this album came from (saved as a.src); reopening an album starts from the saved one
+    let tracklist = null, tlSeq = 0, picked = a.src ? Object.assign({ artist: a.artist, title: a.title, cover: a.cover }, a.src) : null;
+    // still the same album if the name or the catalog cover is unchanged (a title retyped in Korean keeps its source)
+    const pickedNow = () => picked && ((norm(picked.artist) === norm($('#af-artist').value) && norm(picked.title.replace(/ - (single|ep)$/i, '')) === norm($('#af-title').value.replace(/ - (single|ep)$/i, ''))) || (coverKey(picked.cover) && coverKey(picked.cover) === coverKey(a.cover))) ? picked : null;
     const tlst = $('#af-tlst'), tbox = $('#af-tracks'), tin = $('#af-tin');
     const tkey = t => norm(t.title);
     function drawTracks(){
@@ -1397,12 +1441,15 @@ span.glink.red{cursor:default;text-decoration:none}
     async function loadTl(){
       const artist = $('#af-artist').value.trim(), title = $('#af-title').value.trim();
       if (!artist || !title) { tlst.textContent = '아티스트와 앨범명을 먼저 채워주세요.'; return; }
-      const same = picked && norm(picked.artist) === norm(artist) && norm(picked.title.replace(/ - (single|ep)$/i, '')) === norm(title);
+      const my = ++tlSeq; // picking another album while one is loading: only the newest load counts
       tlst.textContent = '트랙리스트 불러오는 중…';
       try {
-        tracklist = await loadTracklist(same ? picked : null, artist, title);
+        const out = await loadTracklist(pickedNow(), artist, title, a.cover);
+        if (my !== tlSeq) return;
+        tracklist = out.list;
+        if (out.src) picked = Object.assign({ artist, title, cover: a.cover }, out.src);
         tlst.textContent = tracklist.length ? `${tracklist.length}곡 · 꽂힌 곡에 체크하세요` : '트랙리스트를 못 찾았어요. 아래에 곡 이름을 직접 넣어주세요.';
-      } catch { tracklist = []; tlst.textContent = '트랙리스트를 불러오지 못했어요. 곡 이름을 직접 넣어주세요.'; }
+      } catch { if (my !== tlSeq) return; tracklist = []; tlst.textContent = '트랙리스트를 불러오지 못했어요. 곡 이름을 직접 넣어주세요.'; }
       drawTracks();
     }
     $('#af-tl').addEventListener('click', loadTl);
@@ -1508,6 +1555,7 @@ span.glink.red{cursor:default;text-decoration:none}
       }
       if (picks.some(p => p.finding)) { tlst.textContent = '곡 링크를 찾는 중이에요. 잠깐 뒤에 다시 눌러주세요.'; return; }
       if (picks.length || a.tracks) a.tracks = picks.map(p => ({ n: p.n || null, title: p.title, yt: p.yt || '' })).sort((x, y) => (x.n || 999) - (y.n || 999));
+      const src = srcOf(pickedNow()); if (src) a.src = src; else delete a.src;
       const okUrl = v => { v = v.trim(); return /^https?:\/\//i.test(v) ? v : ''; };
       Object.assign(a, { artist, title, year: $('#af-year').value.trim(), comment: $('#af-comment').value.trim(), ytm: okUrl($('#af-ytm').value), yt: okUrl($('#af-yt').value), cover: /^covers\/[\w-]+\.jpg$/.test($('#af-cover').value.trim()) ? $('#af-cover').value.trim() : okUrl($('#af-cover').value) });
       const stamp = (() => { const d = new Date(); return today() + ' ' + String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0'); })();
