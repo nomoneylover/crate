@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 181,
+ "seq": 182,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5066,9 +5066,10 @@
    "tags": [
     "Rock",
     "시부야계",
-    "band"
+    "band",
+    "punk"
    ],
-   "rating": 0,
+   "rating": 3.5,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/d2d113c2d6ec2049696871c77d1ddd67/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -5079,9 +5080,27 @@
    "addedAt": "2026-12-27 16:03",
    "moods": [
     "설렘",
-    "청량"
+    "청량",
+    "경쾌"
    ],
-   "updated": "2026-12-27 16:04"
+   "updated": "2026-12-27 16:24"
+  },
+  "my5izckcrcs8": {
+   "artist": "Cymbals",
+   "title": "Sine",
+   "year": "2009",
+   "tags": [
+    "J-Pop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/d7/c7/91/mzi.hrjzbphi.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my5izckcrcs8",
+   "no": 182,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 16:27"
   }
  },
  "boards": [
@@ -5120,7 +5139,8 @@
     "my4kpi230d4k",
     "my4kq7mgzlk4",
     "my57fjqessa6",
-    "my58f3rm538a"
+    "my58f3rm538a",
+    "my5i4gtt7iwg"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
