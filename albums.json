@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 178,
+ "seq": 180,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -4337,7 +4337,8 @@
     "Pop",
     "band",
     "rock",
-    "Blues"
+    "Blues",
+    "live"
    ],
    "rating": 4,
    "comment": "",
@@ -4374,7 +4375,8 @@
    "id": "my10iugof05a",
    "no": 156,
    "added": "2026-12-24",
-   "addedAt": "2026-12-24 12:39"
+   "addedAt": "2026-12-24 12:39",
+   "updated": "2026-12-27 11:26"
   },
   "my10jr6ma8wy": {
    "artist": "ISOxo",
@@ -5002,6 +5004,60 @@
    "added": "2026-12-27",
    "addedAt": "2026-12-27 01:00",
    "updated": "2026-12-27 01:06"
+  },
+  "my57fjqessa6": {
+   "artist": "Cymbals",
+   "title": "requests!",
+   "year": "2003",
+   "tags": [
+    "Asian Music",
+    "band",
+    "시부야계",
+    "Jazz",
+    "live"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bea4f72802442aea03cc02c63187528c/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my57fjqessa6",
+   "no": 179,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 11:03",
+   "moods": [
+    "청량",
+    "드라이브"
+   ],
+   "updated": "2026-12-27 11:26"
+  },
+  "my58f3rm538a": {
+   "artist": "Cymbals",
+   "title": "Love You",
+   "year": "2003",
+   "tags": [
+    "Asian Music",
+    "band",
+    "시부야계",
+    "Jazz",
+    "frenchpop",
+    "lounge"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/60a7be0ac53734302062343267aa5a1e/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my58f3rm538a",
+   "no": 180,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 11:31",
+   "moods": [
+    "몽환",
+    "설렘",
+    "풍성"
+   ],
+   "updated": "2026-12-27 15:44"
   }
  },
  "boards": [
@@ -5038,7 +5094,9 @@
     "my4bbyuzalrc",
     "my4he2h41748",
     "my4kpi230d4k",
-    "my4kq7mgzlk4"
+    "my4kq7mgzlk4",
+    "my57fjqessa6",
+    "my58f3rm538a"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
