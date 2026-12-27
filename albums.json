@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 180,
+ "seq": 181,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5058,6 +5058,30 @@
     "풍성"
    ],
    "updated": "2026-12-27 15:44"
+  },
+  "my5i4gtt7iwg": {
+   "artist": "Cymbals",
+   "title": "Neat,or Cymbal!",
+   "year": "1998",
+   "tags": [
+    "Rock",
+    "시부야계",
+    "band"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d2d113c2d6ec2049696871c77d1ddd67/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my5i4gtt7iwg",
+   "no": 181,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 16:03",
+   "moods": [
+    "설렘",
+    "청량"
+   ],
+   "updated": "2026-12-27 16:04"
   }
  },
  "boards": [
