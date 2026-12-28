@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 182,
+ "seq": 188,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5090,9 +5090,10 @@
    "title": "Sine",
    "year": "2009",
    "tags": [
-    "J-Pop"
+    "J-Pop",
+    "band"
    ],
-   "rating": 0,
+   "rating": 3.5,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/d7/c7/91/mzi.hrjzbphi.jpg/600x600bb.jpg",
    "ytm": "",
@@ -5100,7 +5101,193 @@
    "id": "my5izckcrcs8",
    "no": 182,
    "added": "2026-12-27",
-   "addedAt": "2026-12-27 16:27"
+   "addedAt": "2026-12-27 16:27",
+   "moods": [
+    "몽환",
+    "설렘",
+    "풍성"
+   ],
+   "updated": "2026-12-28 13:36"
+  },
+  "my5jxarecdm2": {
+   "artist": "FORCE OF NATURE / Nujabes / fat jon",
+   "title": "samurai champloo music record impression",
+   "year": "2004",
+   "tags": [
+    "Rap/Hip Hop",
+    "Jazz",
+    "ambient"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee310b2c50073c02a62bc4755d2b764a/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my5jxarecdm2",
+   "no": 183,
+   "added": "2026-12-27",
+   "addedAt": "2026-12-27 16:53",
+   "moods": [
+    "몽환",
+    "미니멀",
+    "나른"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "just forget",
+     "yt": "https://music.youtube.com/watch?v=YeS3PDfUeqM"
+    },
+    {
+     "n": 9,
+     "title": "sanctuary ship",
+     "yt": "https://music.youtube.com/watch?v=knkJY77SgNM"
+    },
+    {
+     "n": 14,
+     "title": "world without words",
+     "yt": "https://music.youtube.com/watch?v=Bi5kyehmeaY"
+    },
+    {
+     "n": 16,
+     "title": "silver morning",
+     "yt": "https://music.youtube.com/watch?v=Gl18jvfi4L0"
+    },
+    {
+     "n": 23,
+     "title": "Who's Theme",
+     "yt": "https://music.youtube.com/watch?v=-qrOon0RwnE"
+    }
+   ],
+   "updated": "2026-12-27 20:30"
+  },
+  "my6sbwnviy8c": {
+   "artist": "Cymbals",
+   "title": "Mr.Noone Special(Tsujo Ban)",
+   "year": "2000",
+   "tags": [
+    "band",
+    "시부야계"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cfff35033d8defcf44c1ed71912069d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my6sbwnviy8c",
+   "no": 184,
+   "added": "2026-12-28",
+   "addedAt": "2026-12-28 13:36",
+   "moods": [
+    "설렘",
+    "경쾌",
+    "깔끔"
+   ],
+   "updated": "2026-12-28 14:19"
+  },
+  "my6u1hht7akd": {
+   "artist": "cymbals",
+   "title": "午前８時の脱走計画",
+   "year": "2023",
+   "tags": [
+    "band",
+    "punk"
+   ],
+   "rating": 2.5,
+   "comment": "",
+   "cover": "covers/my6u0wdh4a42.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "경쾌"
+   ],
+   "id": "my6u1hht7akd",
+   "no": 185,
+   "added": "2026-12-28",
+   "addedAt": "2026-12-28 14:24"
+  },
+  "my6u6i7dy5q7": {
+   "artist": "The Radio Dept.",
+   "title": "Pet Grief",
+   "year": "2006",
+   "tags": [
+    "ambient",
+    "Alternative",
+    "band",
+    "dream-pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43f0805425a022ff897061993f372c51/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my6u6i7dy5q7",
+   "no": 186,
+   "added": "2026-12-28",
+   "addedAt": "2026-12-28 14:28",
+   "updated": "2026-12-28 15:01",
+   "moods": [
+    "풍성",
+    "몽환"
+   ]
+  },
+  "my6u74m93wb4": {
+   "artist": "Aphex Twin",
+   "title": "Selected Ambient Works 85-92",
+   "year": "1992",
+   "tags": [
+    "Electro",
+    "ambient"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/61597432632bf90678b7132db0451f45/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "차가운"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Xtal",
+     "yt": "https://music.youtube.com/watch?v=2tOutF8B3f8"
+    },
+    {
+     "n": 3,
+     "title": "Pulsewidth",
+     "yt": "https://music.youtube.com/watch?v=OtVp5fDBFM4"
+    }
+   ],
+   "id": "my6u74m93wb4",
+   "no": 187,
+   "added": "2026-12-28",
+   "addedAt": "2026-12-28 14:28"
+  },
+  "my6zulbxoetr": {
+   "artist": "SEEMI",
+   "title": "Love Circle",
+   "year": "2026",
+   "tags": [
+    "R&B"
+   ],
+   "rating": 3,
+   "comment": "힘이 잔뜩 들어간 Rnb",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9a1cd47d98f7b580de3055379ba576c5/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "id": "my6zulbxoetr",
+   "no": 188,
+   "added": "2026-12-28",
+   "addedAt": "2026-12-28 17:07",
+   "moods": [
+    "몽환",
+    "풍성",
+    "깔끔",
+    "모던"
+   ],
+   "updated": "2026-12-28 17:18"
   }
  },
  "boards": [
@@ -5140,7 +5327,10 @@
     "my4kq7mgzlk4",
     "my57fjqessa6",
     "my58f3rm538a",
-    "my5i4gtt7iwg"
+    "my5i4gtt7iwg",
+    "my5izckcrcs8",
+    "my6sbwnviy8c",
+    "my6zulbxoetr"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
