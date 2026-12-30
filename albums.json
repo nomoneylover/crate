@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 188,
+ "seq": 189,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5288,6 +5288,33 @@
     "모던"
    ],
    "updated": "2026-12-28 17:18"
+  },
+  "my9ubixrd6kn": {
+   "artist": "Yuragi",
+   "title": "In Your Languages",
+   "year": "2025",
+   "tags": [
+    "band",
+    "japan",
+    "Alternative",
+    "ambient"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0be71e297028f4af25108afe18ef706d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "나른"
+   ],
+   "src": {
+    "dz": 694267421
+   },
+   "id": "my9ubixrd6kn",
+   "no": 189,
+   "added": "2026-12-30",
+   "addedAt": "2026-12-30 16:55"
   }
  },
  "boards": [
@@ -5330,7 +5357,8 @@
     "my5i4gtt7iwg",
     "my5izckcrcs8",
     "my6sbwnviy8c",
-    "my6zulbxoetr"
+    "my6zulbxoetr",
+    "my9ubixrd6kn"
    ],
    "created": "2026-12-01",
    "name": "2026년 12월",
