@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 189,
+ "seq": 190,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5315,6 +5315,31 @@
    "no": 189,
    "added": "2026-12-30",
    "addedAt": "2026-12-30 16:55"
+  },
+  "my9ufdlwsn2g": {
+   "artist": "Himiko Kikuchi",
+   "title": "FLYING BEAGLE",
+   "year": "1987",
+   "tags": [
+    "Jazz",
+    "fusion jazz"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/753119529fba74573b70d6a840aec9ad/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "경쾌",
+    "모던"
+   ],
+   "src": {
+    "dz": 648405081
+   },
+   "id": "my9ufdlwsn2g",
+   "no": 190,
+   "added": "2026-12-30",
+   "addedAt": "2026-12-30 16:58"
   }
  },
  "boards": [
