@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 190,
+ "seq": 192,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5340,6 +5340,56 @@
    "no": 190,
    "added": "2026-12-30",
    "addedAt": "2026-12-30 16:58"
+  },
+  "mycjo8l54bb8": {
+   "artist": "MEENOI",
+   "title": "NOI MAS 3",
+   "year": "2026",
+   "tags": [
+    "Asian Music",
+    "Pop",
+    "R&B"
+   ],
+   "rating": 2,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/38b5755d1976a0959af1e348fc8bd531/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "src": {
+    "dz": 1175217301
+   },
+   "id": "mycjo8l54bb8",
+   "no": 191,
+   "added": "2027-01-01",
+   "addedAt": "2027-01-01 14:20",
+   "moods": [
+    "청량",
+    "따뜻"
+   ],
+   "updated": "2027-01-01 14:26"
+  },
+  "myck97iecwan": {
+   "artist": "OKASHII",
+   "title": "+",
+   "year": "2023",
+   "tags": [
+    "Asian Music",
+    "Pop",
+    "Rap/Hip Hop",
+    "R&B"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0a73cebbdc82ae8e2dd7095abdfa49d/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "src": {
+    "dz": 510604831
+   },
+   "id": "myck97iecwan",
+   "no": 192,
+   "added": "2027-01-01",
+   "addedAt": "2027-01-01 14:37"
   }
  },
  "boards": [
