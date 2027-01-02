@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 199,
+ "seq": 200,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -1656,7 +1656,7 @@
     "Alternative",
     "band"
    ],
-   "rating": 0,
+   "rating": 2,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/faf04404f5ea7b1f1ec317b0ae97550c/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -1669,7 +1669,8 @@
    "id": "mww2d5fshz4w",
    "no": 64,
    "added": "2026-11-25",
-   "addedAt": "2026-11-25 20:52"
+   "addedAt": "2026-11-25 20:52",
+   "updated": "2027-01-02 16:12"
   },
   "mww2mcgjqj4z": {
    "artist": "Grand Theft Auto VI",
@@ -5455,7 +5456,7 @@
     "progressive",
     "Alternative"
    ],
-   "rating": 0,
+   "rating": 3,
    "comment": "",
    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/38/b9/5c38b9c2-7582-b0e6-39f6-a45d3b509a10/603497879922.jpg/600x600bb.jpg",
    "ytm": "",
@@ -5467,7 +5468,20 @@
    "no": 195,
    "added": "2027-01-02",
    "addedAt": "2027-01-02 15:29",
-   "updated": "2027-01-02 15:53"
+   "updated": "2027-01-02 16:17",
+   "moods": [
+    "경쾌",
+    "설렘",
+    "깔끔",
+    "모던"
+   ],
+   "tracks": [
+    {
+     "n": 6,
+     "title": "Leave It",
+     "yt": "https://music.youtube.com/watch?v=tSgz2B-Nn5Y"
+    }
+   ]
   },
   "mye1o3yavwjp": {
    "artist": "Nell",
@@ -5557,7 +5571,9 @@
    "title": "Toto",
    "year": "1978",
    "tags": [
-    "Pop"
+    "Pop",
+    "rock",
+    "band"
    ],
    "rating": 3.5,
    "comment": "",
@@ -5592,7 +5608,8 @@
    "id": "mye27cln8c2m",
    "no": 198,
    "added": "2027-01-02",
-   "addedAt": "2027-01-02 15:47"
+   "addedAt": "2027-01-02 15:47",
+   "updated": "2027-01-02 16:03"
   },
   "mye2aygotn74": {
    "artist": "Piero Piccioni",
@@ -5641,6 +5658,67 @@
    "no": 199,
    "added": "2027-01-02",
    "addedAt": "2027-01-02 15:50"
+  },
+  "mye346706odl": {
+   "artist": "Sweet Trip",
+   "title": "You Will Never Know Why",
+   "year": "2009",
+   "tags": [
+    "Alternative",
+    "band",
+    "rock",
+    "electronic"
+   ],
+   "rating": 4.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f6f838c6f9ae93588ad4a981bc456c25/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "나른",
+    "풍성",
+    "거친"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "Air Supply",
+     "yt": "https://music.youtube.com/watch?v=Nk4UlqMIPhk"
+    },
+    {
+     "n": 4,
+     "title": "Acting",
+     "yt": "https://music.youtube.com/watch?v=59gbH_GAE8Q"
+    },
+    {
+     "n": 5,
+     "title": "Milk",
+     "yt": "https://music.youtube.com/watch?v=BVi0y5VVp1A"
+    },
+    {
+     "n": 6,
+     "title": "Darkness",
+     "yt": "https://music.youtube.com/watch?v=h0L5zUPCtVI"
+    },
+    {
+     "n": 11,
+     "title": "Pretending",
+     "yt": "https://music.youtube.com/watch?v=GVr6Te5GWu0"
+    },
+    {
+     "n": 13,
+     "title": "Your World is Eternally Complete",
+     "yt": "https://music.youtube.com/watch?v=5bqAqW43e2s"
+    }
+   ],
+   "src": {
+    "dz": 1011313
+   },
+   "id": "mye346706odl",
+   "no": 200,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:12"
   }
  },
  "boards": [
