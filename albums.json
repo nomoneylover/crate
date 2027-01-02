@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 194,
+ "seq": 197,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5426,7 +5426,7 @@
     "Jazz",
     "fusion jazz"
    ],
-   "rating": 0,
+   "rating": 3,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/8ca2efc80af196dfd751e5f701e6a865/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -5437,7 +5437,116 @@
    "id": "myckntwbogsp",
    "no": 194,
    "added": "2027-01-01",
-   "addedAt": "2027-01-01 14:48"
+   "addedAt": "2027-01-01 14:48",
+   "moods": [
+    "경쾌",
+    "청량",
+    "깔끔"
+   ],
+   "updated": "2027-01-02 15:17"
+  },
+  "mye1kcbdsy4v": {
+   "artist": "Yes",
+   "title": "90125 (Deluxe Edition)",
+   "year": "1983",
+   "tags": [
+    "Rock"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/38/b9/5c38b9c2-7582-b0e6-39f6-a45d3b509a10/603497879922.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "src": {
+    "itc": 1082025269
+   },
+   "id": "mye1kcbdsy4v",
+   "no": 195,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 15:29"
+  },
+  "mye1o3yavwjp": {
+   "artist": "Nell",
+   "title": "Healing Process",
+   "year": "2006",
+   "tags": [
+    "Asian Music",
+    "band",
+    "rock"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77af3a0ab50524fbffa170a84bbd38b0/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "쓸쓸",
+    "몽환",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 3,
+     "title": "Good Night",
+     "yt": "https://music.youtube.com/watch?v=n2gp3IW5kLA"
+    },
+    {
+     "n": 4,
+     "title": "Counting Pulses",
+     "yt": "https://music.youtube.com/watch?v=sWaLDd1Uark"
+    }
+   ],
+   "src": {
+    "dz": 365120757
+   },
+   "id": "mye1o3yavwjp",
+   "no": 196,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 15:32"
+  },
+  "mye1rrwbw08v": {
+   "artist": "Laurindo Almeida",
+   "title": "Classical Current",
+   "year": "1969",
+   "tags": [
+    "lounge",
+    "band"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/46c5849e08b837b4db7b0e14ac3da4bf/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "설렘",
+    "몽환",
+    "풍성",
+    "깔끔"
+   ],
+   "tracks": [
+    {
+     "n": 3,
+     "title": "Till the End of Time",
+     "yt": "https://music.youtube.com/watch?v=SXPlYI8HdEo"
+    },
+    {
+     "n": 4,
+     "title": "The Lamp Is Low",
+     "yt": "https://music.youtube.com/watch?v=sF0X8eKp3o8"
+    },
+    {
+     "n": 7,
+     "title": "Moon Love",
+     "yt": "https://music.youtube.com/watch?v=iGpsVsDjiiE"
+    }
+   ],
+   "src": {
+    "dz": 439227247
+   },
+   "id": "mye1rrwbw08v",
+   "no": 197,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 15:35"
   }
  },
  "boards": [
