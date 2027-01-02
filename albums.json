@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 197,
+ "seq": 198,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5547,6 +5547,48 @@
    "no": 197,
    "added": "2027-01-02",
    "addedAt": "2027-01-02 15:35"
+  },
+  "mye27cln8c2m": {
+   "artist": "Toto",
+   "title": "Toto",
+   "year": "1978",
+   "tags": [
+    "Pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18a61113ea28b3261a97c6ca167f00ba/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "모던",
+    "깔끔",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Child's Anthem",
+     "yt": "https://music.youtube.com/watch?v=xSQLmnQ0QoE"
+    },
+    {
+     "n": 3,
+     "title": "Georgy Porgy",
+     "yt": "https://music.youtube.com/watch?v=bcdnJG9G7uQ"
+    },
+    {
+     "n": 9,
+     "title": "Hold the Line",
+     "yt": "https://music.youtube.com/watch?v=QS_0_SI6oXU"
+    }
+   ],
+   "src": {
+    "dz": 116633
+   },
+   "id": "mye27cln8c2m",
+   "no": 198,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 15:47"
   }
  },
  "boards": [
