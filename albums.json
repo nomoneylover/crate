@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 192,
+ "seq": 194,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5378,7 +5378,7 @@
     "Rap/Hip Hop",
     "R&B"
    ],
-   "rating": 0,
+   "rating": 2,
    "comment": "",
    "cover": "https://cdn-images.dzcdn.net/images/cover/c0a73cebbdc82ae8e2dd7095abdfa49d/1000x1000-000000-80-0-0.jpg",
    "ytm": "",
@@ -5389,7 +5389,55 @@
    "id": "myck97iecwan",
    "no": 192,
    "added": "2027-01-01",
-   "addedAt": "2027-01-01 14:37"
+   "addedAt": "2027-01-01 14:37",
+   "moods": [
+    "몽환",
+    "나른",
+    "풍성"
+   ],
+   "updated": "2027-01-01 14:42"
+  },
+  "myckls9eqc9g": {
+   "artist": "ch1tkey",
+   "title": "CH1T WORLD",
+   "year": "2025",
+   "tags": [
+    "Asian Music",
+    "hip-hop"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a49a78fac2be4052a32c08e776f82c7f/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "src": {
+    "dz": 843627482
+   },
+   "id": "myckls9eqc9g",
+   "no": 193,
+   "added": "2027-01-01",
+   "addedAt": "2027-01-01 14:46"
+  },
+  "myckntwbogsp": {
+   "artist": "T-Square",
+   "title": "Gravity",
+   "year": "1998",
+   "tags": [
+    "Jazz",
+    "fusion jazz"
+   ],
+   "rating": 0,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ca2efc80af196dfd751e5f701e6a865/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "src": {
+    "dz": 151873972
+   },
+   "id": "myckntwbogsp",
+   "no": 194,
+   "added": "2027-01-01",
+   "addedAt": "2027-01-01 14:48"
   }
  },
  "boards": [
