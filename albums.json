@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 200,
+ "seq": 211,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5719,6 +5719,437 @@
    "no": 200,
    "added": "2027-01-02",
    "addedAt": "2027-01-02 16:12"
+  },
+  "mye4jas9wm6o": {
+   "artist": "Gilberto Gil",
+   "title": "Luar",
+   "year": "1981",
+   "tags": [
+    "MPB",
+    "Pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d9/a9/0e/d9a90e00-d585-507e-f4b5-6eb2f766283a/190296652837.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "경쾌",
+    "선명",
+    "청량",
+    "풍성",
+    "깔끔"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "A gente precisa ver o luar",
+     "yt": "https://music.youtube.com/watch?v=qf3yn_egk9w"
+    },
+    {
+     "n": 2,
+     "title": "Palco",
+     "yt": "https://music.youtube.com/watch?v=ou78Tuy_MNM"
+    },
+    {
+     "n": 7,
+     "title": "Cores vivas",
+     "yt": "https://music.youtube.com/watch?v=FBcZKsmKQMI"
+    }
+   ],
+   "src": {
+    "itc": 1570201226
+   },
+   "id": "mye4jas9wm6o",
+   "no": 201,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:52"
+  },
+  "mye4k88ynmo3": {
+   "artist": "Bruno Major",
+   "title": "To Let A Good Thing Die",
+   "year": "2020",
+   "tags": [
+    "Alternative",
+    "Pop"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/818c716c3a4789da6fd087f378e847d4/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "나른",
+    "풍성"
+   ],
+   "tracks": [
+    {
+     "n": 2,
+     "title": "The Most Beautiful Thing",
+     "yt": "https://music.youtube.com/watch?v=1nml-_YE2OU"
+    },
+    {
+     "n": 3,
+     "title": "Nothing",
+     "yt": "https://music.youtube.com/watch?v=ucRVDoFkcxc"
+    },
+    {
+     "n": 4,
+     "title": "Regent's Park",
+     "yt": "https://music.youtube.com/watch?v=sSvAFjpLaGA"
+    },
+    {
+     "n": 10,
+     "title": "To Let A Good Thing Die",
+     "yt": "https://music.youtube.com/watch?v=zDer6_AO_5o"
+    }
+   ],
+   "src": {
+    "dz": 353376437
+   },
+   "id": "mye4k88ynmo3",
+   "no": 202,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:53"
+  },
+  "mye4kwzl94tv": {
+   "artist": "Michael Franks",
+   "title": "One Bad Habit",
+   "year": "1980",
+   "tags": [
+    "Pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/c9/6e/1cc96e8a-f708-198a-bded-a7cc355ae9a1/mzi.pppoizxb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "깔끔",
+    "미니멀",
+    "나른"
+   ],
+   "src": {
+    "itc": 484856295
+   },
+   "id": "mye4kwzl94tv",
+   "no": 203,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:53"
+  },
+  "mye4lx27typi": {
+   "artist": "Michael Franks",
+   "title": "Sleeping Gypsy",
+   "year": "1977",
+   "tags": [
+    "Pop",
+    "bossanova"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/6b/cc/23/mzi.fdmkltsb.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "여름"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "The Lady Wants to Know",
+     "yt": "https://music.youtube.com/watch?v=M9SP6F2O1Ls"
+    },
+    {
+     "n": 6,
+     "title": "Antonio's Song (The Rainbow)",
+     "yt": "https://music.youtube.com/watch?v=unDIL9TuB6M"
+    },
+    {
+     "n": 8,
+     "title": "Down In Brazil",
+     "yt": "https://music.youtube.com/watch?v=sbh_QlRHhJc"
+    }
+   ],
+   "src": {
+    "itc": 484766300
+   },
+   "id": "mye4lx27typi",
+   "no": 204,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:54"
+  },
+  "mye4mtyg1bro": {
+   "artist": "Whys Young",
+   "title": "The Myth Of Sisyphus",
+   "year": "2025",
+   "tags": [
+    "Folk",
+    "indie",
+    "band"
+   ],
+   "rating": 3,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/1b/7e/bf1b7e26-73d5-8202-85ca-aebe0dfdd23f/5026854179872.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "쓸쓸",
+    "몽환",
+    "풍성",
+    "깔끔"
+   ],
+   "src": {
+    "itc": 1849361485
+   },
+   "id": "mye4mtyg1bro",
+   "no": 205,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:55"
+  },
+  "mye4nbm382ks": {
+   "artist": "Lily Chou-Chou",
+   "title": "呼吸",
+   "year": "2008",
+   "tags": [
+    "Alternative"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc19a0767a4b2e13c885b8e596787f90/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "나른",
+    "몽환",
+    "깔끔",
+    "여름"
+   ],
+   "src": {
+    "dz": 798511891
+   },
+   "id": "mye4nbm382ks",
+   "no": 206,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:55"
+  },
+  "mye4o04yh1rx": {
+   "artist": "Taeko Onuki",
+   "title": "SUNSHOWER",
+   "year": "1977",
+   "tags": [
+    "Asian Music",
+    "citypop",
+    "japan",
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d97de7a8655d9ebdbdad68a4578bce8c/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "선명",
+    "나른",
+    "풍성",
+    "깔끔"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Summer Connection",
+     "yt": "https://music.youtube.com/watch?v=9uSRhU6BNqA"
+    },
+    {
+     "n": 4,
+     "title": "Tokai",
+     "yt": "https://music.youtube.com/watch?v=usT41_Kz5UA"
+    },
+    {
+     "n": 8,
+     "title": "Silent Screamer",
+     "yt": "https://music.youtube.com/watch?v=Avn69hPBVDQ"
+    }
+   ],
+   "src": {
+    "dz": 830059601
+   },
+   "id": "mye4o04yh1rx",
+   "no": 207,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:56"
+  },
+  "mye4orheustd": {
+   "artist": "Taeko Onuki",
+   "title": "Mignonne (Mastered by Bernie Grundman)",
+   "year": "1978",
+   "tags": [
+    "Asian Music",
+    "citypop",
+    "band",
+    "japan"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d70bdb7a85d3b118e3291bdc97e2df6/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "경쾌",
+    "깔끔",
+    "풍성",
+    "모던"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Jajauma Musume",
+     "yt": "https://music.youtube.com/watch?v=3rHObjo2Bu4"
+    },
+    {
+     "n": 3,
+     "title": "Tasogare",
+     "yt": "https://music.youtube.com/watch?v=wFtwIXD8fUk"
+    },
+    {
+     "n": 7,
+     "title": "4:00 A.M.",
+     "yt": "https://music.youtube.com/watch?v=_sOKkON_UnQ"
+    }
+   ],
+   "src": {
+    "dz": 275619132
+   },
+   "id": "mye4orheustd",
+   "no": 208,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:56"
+  },
+  "mye4r0otyv2c": {
+   "artist": "Bobby Caldwell",
+   "title": "What You Won't Do for Love",
+   "year": "1978",
+   "tags": [
+    "Jazz",
+    "pop",
+    "band"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0218fd347b94d34935dd025cdd7a7e09/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "드라이브",
+    "모던",
+    "깔끔",
+    "쓸쓸"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Special to Me",
+     "yt": "https://music.youtube.com/watch?v=ngo1Z7EaqkI"
+    },
+    {
+     "n": 2,
+     "title": "My Flame",
+     "yt": "https://music.youtube.com/watch?v=G9Ds1ev9GeM"
+    },
+    {
+     "n": 6,
+     "title": "What You Won't Do for Love",
+     "yt": "https://music.youtube.com/watch?v=n9DmdAwUbxc"
+    }
+   ],
+   "src": {
+    "dz": 289027112
+   },
+   "id": "mye4r0otyv2c",
+   "no": 209,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:58"
+  },
+  "mye4ru6eix2f": {
+   "artist": "Broccoli, you too?",
+   "title": "Graduation",
+   "year": "2010",
+   "tags": [
+    "Asian Music",
+    "band",
+    "Alternative",
+    "indie"
+   ],
+   "rating": 3.5,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1af5623c5cdc5488cd8c64ad471fb932/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "쓸쓸",
+    "경쾌",
+    "깔끔",
+    "미니멀"
+   ],
+   "src": {
+    "dz": 648969441
+   },
+   "id": "mye4ru6eix2f",
+   "no": 210,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 16:59"
+  },
+  "mye4tlixtc3j": {
+   "artist": "Quincy Jones",
+   "title": "The Dude",
+   "year": "1981",
+   "tags": [
+    "Jazz",
+    "lounge",
+    "pop"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e68f2af0c6e7fbfc9e60e7a61c8ec37/1000x1000-000000-80-0-0.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "경쾌",
+    "설렘",
+    "깔끔",
+    "모던",
+    "청량"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Ai No Corrida",
+     "yt": "https://music.youtube.com/watch?v=NVTVheyDY4s"
+    },
+    {
+     "n": 2,
+     "title": "The Dude",
+     "yt": "https://music.youtube.com/watch?v=qHDny3772ww"
+    },
+    {
+     "n": 5,
+     "title": "Something Special",
+     "yt": "https://music.youtube.com/watch?v=NEdBGk9YlgE"
+    },
+    {
+     "n": 8,
+     "title": "Velas",
+     "yt": "https://music.youtube.com/watch?v=UrRAhvYJ1a8"
+    }
+   ],
+   "src": {
+    "dz": 67271362
+   },
+   "id": "mye4tlixtc3j",
+   "no": 211,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 17:00"
   }
  },
  "boards": [
