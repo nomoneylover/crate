@@ -5450,7 +5450,10 @@
    "title": "90125 (Deluxe Edition)",
    "year": "1983",
    "tags": [
-    "Rock"
+    "Rock",
+    "band",
+    "progressive",
+    "Alternative"
    ],
    "rating": 0,
    "comment": "",
@@ -5463,7 +5466,8 @@
    "id": "mye1kcbdsy4v",
    "no": 195,
    "added": "2027-01-02",
-   "addedAt": "2027-01-02 15:29"
+   "addedAt": "2027-01-02 15:29",
+   "updated": "2027-01-02 15:53"
   },
   "mye1o3yavwjp": {
    "artist": "Nell",
