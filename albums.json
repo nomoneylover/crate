@@ -1,6 +1,6 @@
 {
  "v": 1,
- "seq": 198,
+ "seq": 199,
  "site": {
   "title": "밍귤 크레이트",
   "intro": "들은 앨범을 보드에 꽂아두는 곳. 커버를 누르면 유튜브 뮤직으로 넘어가요."
@@ -5589,6 +5589,54 @@
    "no": 198,
    "added": "2027-01-02",
    "addedAt": "2027-01-02 15:47"
+  },
+  "mye2aygotn74": {
+   "artist": "Piero Piccioni",
+   "title": "Amore mio aiutami (Original Motion Picture Soundtrack)",
+   "year": "1969",
+   "tags": [
+    "Soundtrack",
+    "lounge"
+   ],
+   "rating": 4,
+   "comment": "",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/82/ba/7682ba04-9b7f-3702-d36c-ed6d9d6531ab/mzi.euodqngr.jpg/600x600bb.jpg",
+   "ytm": "",
+   "yt": "",
+   "moods": [
+    "몽환",
+    "풍성",
+    "따뜻"
+   ],
+   "tracks": [
+    {
+     "n": 1,
+     "title": "Amore mio aiutami",
+     "yt": "https://music.youtube.com/watch?v=TOBkxhzF6jU"
+    },
+    {
+     "n": 2,
+     "title": "Miss Luna special",
+     "yt": "https://music.youtube.com/watch?v=zgov2efSNHc"
+    },
+    {
+     "n": 3,
+     "title": "Violino",
+     "yt": "https://music.youtube.com/watch?v=Dvdz2_8gQeA"
+    },
+    {
+     "n": 4,
+     "title": "Amanda's Train",
+     "yt": "https://music.youtube.com/watch?v=OwNtDD_aigc"
+    }
+   ],
+   "src": {
+    "itc": 404406934
+   },
+   "id": "mye2aygotn74",
+   "no": 199,
+   "added": "2027-01-02",
+   "addedAt": "2027-01-02 15:50"
   }
  },
  "boards": [
